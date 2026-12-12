@@ -1,17 +1,37 @@
 # Season 5 — Machines and Energy
 
-Deep field season. Expands Season 1 episodes 15–17.
+How steam, combustion engines, and electrification remade work, distance, and light — and what industrial power still cannot promise without a bill.
 
-## Planned episodes
+Deepens Season 1 Map episodes 15–17.
 
-| # | Episode | Deepens Map |
-|---|---|---|
-| 1 | Work before steam | 15 |
-| 2 | Newcomen to Watt | 15 |
-| 3 | Rail and the factory | 15 |
-| 4 | Otto, Diesel, and the road | 16 |
-| 5 | Flight’s engines | 16 |
-| 6 | Faraday and the generator | 17 |
-| 7 | Edison, Westinghouse, and the grid | 17 |
-| 8 | Fossil power and its bill | 15–17 |
-| 9 | The electrified sequel | 16–17 |
+## Arc A — Steam and the factory
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 1 | Work before steam | pre-1712 | 15 |
+| 2 | Newcomen to Watt | 1712–1780s | 15 |
+| 3 | Rail and the factory | 1820s onward | 15 |
+
+## Arc B — Combustion and mobility
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 4 | Otto, Diesel, and the road | 1876 onward | 16 |
+| 5 | Flight’s engines | 1903 onward | 16 |
+
+## Arc C — Electricity
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 6 | Faraday and the generator | 1831 onward | 17 |
+| 7 | Edison, Westinghouse, and the grid | 1880s onward | 17 |
+
+## Arc D — Cost and honesty
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 8 | Fossil power and its bill | 19th c. onward | 15–17 |
+| 9 | The electrified sequel | 20th c. onward | 16–17 |
+| 10 | What machines still cannot promise | — | 15–17 |
+
+Episodes live in [episodes/](episodes/).
