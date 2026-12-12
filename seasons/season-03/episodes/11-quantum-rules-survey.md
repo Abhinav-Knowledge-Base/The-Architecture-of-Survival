@@ -36,4 +36,4 @@ Season 1 episode 3; Season 6/7 for technology descendants.
 
 ## Baton
 
-Next: what physics still cannot settle.
+Next: rockets and orbital flight.

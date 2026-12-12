@@ -1,8 +1,8 @@
 # Season 13 — Civil Infrastructure
 
-How concrete, steel, water works, and ports made dense settlement survivable at scale.
+How concrete, steel, water works, ports, and freight corridors made dense settlement survivable at scale.
 
-Deepens Season 1 Map episode 26.
+Deepens Season 1 Map episode 26 (and Season 5 for ships and containers).
 
 ## Arc A — Materials that hold cities
 
@@ -19,13 +19,14 @@ Deepens Season 1 Map episode 26.
 | 4 | Urban water and sewer works | 19th c. | 26, 10 |
 | 5 | Dams and hydraulic systems | 19th–20th c. | 26 |
 | 6 | Ports, roads, and corridors | 19th c. onward | 26 |
+| 7 | Container terminals and freight hubs | mid-20th c. onward | 26, 16 |
 
 ## Arc C — Honesty
 
 | # | Episode | Date | Deepens Map |
 |---|---|---|---|
-| 7 | Failure modes and maintenance | 20th c. | 26 |
-| 8 | Infrastructure and inequality | 20th c. | 26 |
-| 9 | What infrastructure still cannot promise | — | 26 |
+| 8 | Failure modes and maintenance | 20th c. | 26 |
+| 9 | Infrastructure and inequality | 20th c. | 26 |
+| 10 | What infrastructure still cannot promise | — | 26 |
 
 Episodes planned — deep prose not yet written.

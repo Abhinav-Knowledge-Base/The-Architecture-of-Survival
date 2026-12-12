@@ -46,10 +46,12 @@ Deepens Season 1 Map episodes 6–11.
 | 16 | Resistance and stewardship | mid-20th c.–present | 9 |
 | 17 | Insulin, blood, and ORS | 1818–1970s | 9–11 |
 
-## Arc F — Limits
+## Arc F — Birth, brain, and limits
 
 | # | Episode | Date | Deepens Map |
 |---|---|---|---|
-| 18 | What medicine still cannot promise | — | 6–11 |
+| 18 | Maternal and reproductive health | 19th c. onward | 8–11 |
+| 19 | The neuron, the mind, and psychiatry | 1890s onward | 11 |
+| 20 | What medicine still cannot promise | — | 6–11 |
 
 Episodes live in [episodes/](episodes/).

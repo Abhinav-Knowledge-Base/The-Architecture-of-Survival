@@ -36,4 +36,4 @@ Season 1 episode 20.
 
 ## Baton
 
-Next: what computation still cannot do.
+Next: machine learning and artificial intelligence.

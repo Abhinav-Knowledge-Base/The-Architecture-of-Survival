@@ -1,6 +1,6 @@
 # Season 3 — Astrophysics and the Cosmos
 
-How humans learned to measure the sky, turn gravity into mathematics, remake space and time, and read the universe’s expansion — and what physics still cannot settle.
+How humans learned to measure the sky, turn gravity into mathematics, remake space and time, read the universe’s expansion, and place machines in orbit — and what physics still cannot settle.
 
 Deepens Season 1 Map episodes 1–4.
 
@@ -29,11 +29,18 @@ Deepens Season 1 Map episodes 1–4.
 | 9 | CMB and precision cosmology | 1965 onward | 4 |
 | 10 | Exoplanets and biosignatures | 1995 onward | 4 |
 
-## Arc D — Limits
+## Arc D — Reaching orbit
 
 | # | Episode | Date | Deepens Map |
 |---|---|---|---|
 | 11 | Quantum rules (survey) | 1900–1930s | 3 |
-| 12 | What physics still cannot settle | — | 1–4 |
+| 12 | Rockets and orbital flight | 1920s–1960s | 2, 4 |
+| 13 | Satellites for Earth and sky | 1957 onward | 4 |
+
+## Arc E — Limits
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 14 | What physics still cannot settle | — | 1–4 |
 
 Episodes live in [episodes/](episodes/).

@@ -1,6 +1,6 @@
 ---
 title: Edison, Westinghouse, and the grid
-number: 7
+number: 8
 date: 1880s onward
 field: Machines & energy
 logline: Central stations, AC transmission, and standards turned electricity into a utility people could switch on.

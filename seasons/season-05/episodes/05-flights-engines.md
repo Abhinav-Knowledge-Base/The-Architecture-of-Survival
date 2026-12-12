@@ -36,4 +36,4 @@ Season 1 episode 16.
 
 ## Baton
 
-Next: Faraday and the generator.
+Next: ships, containers, and the sea lane.

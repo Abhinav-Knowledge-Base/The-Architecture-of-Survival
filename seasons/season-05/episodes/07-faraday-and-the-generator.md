@@ -1,6 +1,6 @@
 ---
 title: Faraday and the generator
-number: 6
+number: 7
 date: 1831 onward
 field: Machines & energy
 logline: Electromagnetic induction turned motion into current — the discovery behind every generator and motor.

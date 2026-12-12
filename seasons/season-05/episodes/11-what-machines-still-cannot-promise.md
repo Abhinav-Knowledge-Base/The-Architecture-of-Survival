@@ -1,6 +1,6 @@
 ---
 title: What machines still cannot promise
-number: 10
+number: 11
 date: —
 field: Machines & energy
 logline: Energy access, climate limits, and fair transition remain open — the honest edge of Season 5 before computing in Season 6.

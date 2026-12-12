@@ -1,6 +1,6 @@
 ---
 title: Fossil power and its bill
-number: 8
+number: 9
 date: 19th c. onward
 field: Machines & energy
 logline: Coal, oil, and gas bought density and speed — and left pollution, geopolitics, and climate as the invoice.

@@ -1,6 +1,6 @@
 ---
 title: What medicine still cannot promise
-number: 18
+number: 20
 date: —
 field: Medicine & public health
 logline: Access gaps, chronic disease, pandemics, and antimicrobial resistance remain — the honest edge of Season 2 before the sky opens in Season 3.
@@ -32,7 +32,7 @@ Deep seasons mean the field is solved. They mean the field is worth years of att
 
 ## Deepens
 
-Season 1 episodes 6–11; forward looks to ART, artemisinin, screening, and newborn care belong in later expansions.
+Season 1 episodes 6–11; maternal, reproductive, and brain medicine now sit inside this season’s arcs.
 
 ## Baton
 

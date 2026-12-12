@@ -1,6 +1,6 @@
 ---
 title: What computation still cannot do
-number: 9
+number: 10
 date: —
 field: Computing & information
 logline: Undecidability, energy, trust, and unequal access remain open — the honest edge of Season 6 before chemistry in Season 7.

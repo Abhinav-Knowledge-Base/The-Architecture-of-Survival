@@ -1,6 +1,6 @@
 ---
 title: The electrified sequel
-number: 9
+number: 10
 date: 20th c. onward
 field: Machines & energy
 logline: Motors, appliances, and digital loads made electricity the default medium of work — while generation stayed contested.
