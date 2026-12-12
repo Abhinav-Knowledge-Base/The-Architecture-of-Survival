@@ -14,7 +14,15 @@ const fields = [
   { name: 'Machines & energy', season: 'season-05' },
   { name: 'Computing', season: 'season-06' },
   { name: 'Chemistry & materials', season: 'season-07' },
+  { name: 'Biology & genetics', season: 'season-08' },
+  { name: 'Earth & climate', season: 'season-09' },
+  { name: 'Measurement', season: 'season-10' },
+  { name: 'Communications', season: 'season-11' },
+  { name: 'Nuclear', season: 'season-12' },
+  { name: 'Infrastructure', season: 'season-13' },
+  { name: 'Statistics & risk', season: 'season-14' },
 ];
+const deepFields = seasons.filter((season) => season.slug !== 'season-01').length;
 ---
 
 <Layout
@@ -32,7 +40,7 @@ const fields = [
     <div><dt>Seasons</dt><dd>{seasons.length}</dd></div>
     <div><dt>Map dossiers</dt><dd>{map?.episodes.length ?? 0}</dd></div>
     <div><dt>Episodes written</dt><dd>{written}</dd></div>
-    <div><dt>Deep fields</dt><dd>6</dd></div>
+    <div><dt>Deep fields</dt><dd>{deepFields}</dd></div>
   </dl>
 
   <section id="fields">

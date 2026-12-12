@@ -23,7 +23,7 @@ const SEASON_META: Record<string, { title: string; order: number; dek: string }>
   'season-01': {
     title: 'The Map',
     order: 1,
-    dek: 'Basics across cosmos, chemistry, medicine, food, machines, and computing — a survey of discoveries and inventions.',
+    dek: 'Basics across every major field — a survey of discoveries and inventions.',
   },
   'season-02': {
     title: 'Medicine and Public Health',
@@ -55,9 +55,44 @@ const SEASON_META: Record<string, { title: string; order: number; dek: string }>
     order: 7,
     dek: 'The periodic table, synthesis, polymers, metals, and modern materials.',
   },
+  'season-08': {
+    title: 'Biology and Genetics',
+    order: 8,
+    dek: 'Inheritance, molecular biology, genomics, and biotechnology — map planned.',
+  },
+  'season-09': {
+    title: 'Earth System and Climate',
+    order: 9,
+    dek: 'Tectonics, climate physics, and Earth observation — map planned.',
+  },
+  'season-10': {
+    title: 'Measurement and Instruments',
+    order: 10,
+    dek: 'Clocks, standards, optics, and metrology — map planned.',
+  },
+  'season-11': {
+    title: 'Communications',
+    order: 11,
+    dek: 'Telegraph, radio, telephony, and information theory — map planned.',
+  },
+  'season-12': {
+    title: 'Nuclear Science and Energy',
+    order: 12,
+    dek: 'Radioactivity, fission, reactors, and isotopes — map planned.',
+  },
+  'season-13': {
+    title: 'Civil Infrastructure',
+    order: 13,
+    dek: 'Concrete, steel, water works, and ports — map planned.',
+  },
+  'season-14': {
+    title: 'Statistics and Risk',
+    order: 14,
+    dek: 'Probability, trials, epidemiology maths, and evidence — map planned.',
+  },
 };
 
-const files = import.meta.glob('../../../seasons/season-0{1,2,3,4,5,6,7}/episodes/*.md', {
+const files = import.meta.glob('../../../seasons/season-*/episodes/*.md', {
   query: '?raw',
   import: 'default',
   eager: true,

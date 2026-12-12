@@ -32,7 +32,7 @@ Evolution is not a ladder with humans as the destined top rung.
 
 ## Deepens
 
-Season 2 (medicine applications) and Season 7 (molecular chemistry); Story of Everything for deep time.
+Season 8 — Biology and Genetics; Season 1 episode 21 for the genetics doorway; Season 2 (medicine applications); Story of Everything for deep time.
 
 ## Baton
 

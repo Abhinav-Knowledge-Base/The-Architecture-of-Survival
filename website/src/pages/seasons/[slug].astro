@@ -17,7 +17,10 @@ if (!series) throw new Error(`Unknown season: ${slug}`);
   <h1>{series.title}</h1>
   <p class="dek">{series.dek}</p>
   {series.episodes.length === 0 ? (
-    <p class="note">Episode list is planned. Deep prose for this field season is still being written. Start with <a href={withBase('/seasons/season-01')}>The Map</a>.</p>
+    <p class="note">
+      Episode map is planned in this season’s README. Deep prose is not written yet. Start with{' '}
+      <a href={withBase('/seasons/season-01')}>The Map</a>, then return when this field volume is filled in.
+    </p>
   ) : (
     <ol class="catalog">
       {series.episodes.map((episode) => (

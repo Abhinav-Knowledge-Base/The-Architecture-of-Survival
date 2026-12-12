@@ -46,6 +46,17 @@ Basics across the major scientific fields. Watch in order, then open a deep seas
 | 18 | The transistor and semiconductors | 1947 |
 | 19 | The stored-program computer | 1945–1950s |
 | 20 | Networks and the Internet | 1969–1980s |
-| 21 | Coda — From the Map to the field seasons | — |
+
+## Further fields
+| # | Episode | Date |
+|---|---|---|
+| 21 | Genetics and molecular biology | 1900 / 1953 onward |
+| 22 | Earth system and climate | 1912 / 1950s onward |
+| 23 | Measurement and instruments | 17th c. onward |
+| 24 | Communications before the Net | 1830s–1940s |
+| 25 | Nuclear science and energy | 1896 / 1942 onward |
+| 26 | Civil infrastructure | 19th c. onward |
+| 27 | Statistics and risk | 17th c. onward |
+| 28 | Coda — From the Map to the field seasons | — |
 
 Episodes live in [episodes/](episodes/).

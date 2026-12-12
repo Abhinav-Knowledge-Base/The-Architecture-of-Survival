@@ -10,6 +10,6 @@
 
 ## Field baton rules
 
-- Season 1 never pretends a field is finished; it points to Seasons 2–7.
+- Season 1 never pretends a field is finished; it points to Seasons 2–14.
 - Deep seasons may expand history and mechanism; they stay inside their field.
 - Cross-links use Knowledge Base URLs.

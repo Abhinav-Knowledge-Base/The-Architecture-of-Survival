@@ -36,4 +36,4 @@ Season 6 — Computing and Information.
 
 ## Baton
 
-Next: coda — how the Map hands off to the field seasons.
+Next: genetics and molecular biology — further fields on the Map.
