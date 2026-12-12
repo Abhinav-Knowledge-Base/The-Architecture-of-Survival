@@ -32,7 +32,7 @@ Level 1: many precise tests. Open questions remain at quantum-gravity scales.
 
 ## Deepens
 
-Season 2 — Cosmos and Physics.
+Season 3 — Astrophysics and the Cosmos.
 
 ## Baton
 

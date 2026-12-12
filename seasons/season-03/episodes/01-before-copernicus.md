@@ -32,7 +32,7 @@ Pre-Copernican astronomy was not “stupid”; it was a working mathematical cul
 
 ## Deepens
 
-Season 1 episode 1.
+Season 1 episode 1. Continues in Season 3 — Astrophysics and the Cosmos.
 
 ## Baton
 

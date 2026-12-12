@@ -32,7 +32,7 @@ Imaging finds; treatment still has to act.
 
 ## Deepens
 
-Season 3 — Medicine and Public Health.
+Season 2 — Medicine and Public Health.
 
 ## Baton
 

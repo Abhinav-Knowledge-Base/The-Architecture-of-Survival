@@ -26,14 +26,14 @@ const SEASON_META: Record<string, { title: string; order: number; dek: string }>
     dek: 'Basics across cosmos, chemistry, medicine, food, machines, and computing — a survey of discoveries and inventions.',
   },
   'season-02': {
-    title: 'Cosmos and Physics',
+    title: 'Medicine and Public Health',
     order: 2,
-    dek: 'Astronomy, gravity, relativity, cosmology, and the measurement of the universe.',
+    dek: 'Germs, vaccines, antibiotics, sanitation, surgery, and the modern clinic.',
   },
   'season-03': {
-    title: 'Medicine and Public Health',
+    title: 'Astrophysics and the Cosmos',
     order: 3,
-    dek: 'Germs, vaccines, antibiotics, sanitation, surgery, and the modern clinic.',
+    dek: 'Astronomy, gravity, relativity, cosmology, and the measurement of the universe.',
   },
   'season-04': {
     title: 'Food and Agriculture',

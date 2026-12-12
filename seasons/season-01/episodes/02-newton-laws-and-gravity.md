@@ -32,7 +32,7 @@ Newton did not “invent gravity”; he formulated a universal law that predicte
 
 ## Deepens
 
-Season 2 — Cosmos and Physics.
+Season 3 — Astrophysics and the Cosmos.
 
 ## Baton
 

@@ -1,18 +1,22 @@
-# Season 3 — Medicine and Public Health
+# Season 3 — Astrophysics and the Cosmos
 
-Deep field season. Expands Season 1 episodes 7–11 (and medical edges of 6).
+Deep field season on astronomy, gravity, relativity, cosmology, and measurement of the universe. Expands Season 1 Map episodes 1–4.
 
 ## Planned episodes
 
 | # | Episode | Deepens Map |
 |---|---|---|
-| 1 | Before the microbe | 7 |
-| 2 | Pasteur and Koch | 7 |
-| 3 | Jenner to eradication | 8 |
-| 4 | The immunization century | 8 |
-| 5 | Penicillin to resistance | 9 |
-| 6 | Sewers, filters, chlorine | 10 |
-| 7 | Anaesthesia and antisepsis | 11 |
-| 8 | X-rays to modern imaging | 11 |
-| 9 | Insulin, ORS, and blood | 9–11 |
-| 10 | What medicine still cannot promise | 7–11 |
+| 1 | Before Copernicus | 1 |
+| 2 | Kepler’s ellipses | 1 |
+| 3 | Galileo’s instruments | 1 |
+| 4 | Newton’s workshop | 2 |
+| 5 | Light, fields, and Maxwell | 2–3 |
+| 6 | Special relativity | 3 |
+| 7 | General relativity and tests | 3 |
+| 8 | Expanding universe | 4 |
+| 9 | CMB and precision cosmology | 4 |
+| 10 | Exoplanets and biosignatures | 4 |
+| 11 | Quantum rules (survey) | 3 |
+| 12 | What physics still cannot settle | 1–4 |
+
+Pilot prose starts in [episodes/](episodes/).

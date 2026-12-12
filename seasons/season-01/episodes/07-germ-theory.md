@@ -32,7 +32,7 @@ Germ theory does not say every illness is an infection.
 
 ## Deepens
 
-Season 3 — Medicine and Public Health.
+Season 2 — Medicine and Public Health.
 
 ## Baton
 

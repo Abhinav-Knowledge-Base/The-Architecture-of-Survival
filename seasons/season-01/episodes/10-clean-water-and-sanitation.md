@@ -32,7 +32,7 @@ A toilet without sewers and treatment is only half a system.
 
 ## Deepens
 
-Season 3 — Medicine and Public Health.
+Season 2 — Medicine and Public Health.
 
 ## Baton
 

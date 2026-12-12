@@ -32,7 +32,7 @@ One vaccine is not “all vaccines”; each has its own evidence and schedule.
 
 ## Deepens
 
-Season 3 — Medicine and Public Health.
+Season 2 — Medicine and Public Health.
 
 ## Baton
 

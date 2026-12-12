@@ -32,7 +32,7 @@ Refrigeration is infrastructure under other breakthroughs, not only a kitchen ap
 
 ## Deepens
 
-Season 4 — Food and Agriculture; Season 3 for vaccine cold chains.
+Season 4 — Food and Agriculture; Season 2 for vaccine cold chains.
 
 ## Baton
 

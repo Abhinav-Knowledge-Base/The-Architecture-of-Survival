@@ -32,7 +32,7 @@ Antibiotics do not treat viruses.
 
 ## Deepens
 
-Season 3 — Medicine and Public Health.
+Season 2 — Medicine and Public Health.
 
 ## Baton
 

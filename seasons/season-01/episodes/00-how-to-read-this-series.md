@@ -32,7 +32,7 @@ Confusing The Scientific Story of Everything (one chronology) with this series (
 
 ## Deepens
 
-Every field season below. Start with cosmos if you want the sky; medicine if you want the body; computing if you want the machine that runs on logic.
+Every field season below. Start with medicine if you want the body; astrophysics if you want the sky; computing if you want the machine that runs on logic.
 
 ## Baton
 
