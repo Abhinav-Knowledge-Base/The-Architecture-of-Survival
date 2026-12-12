@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getSeriesSeason } from '../lib/seasons';
+import { withBase } from '../lib/base';
+
+const map = getSeriesSeason('season-01');
+const dated = (map?.episodes ?? []).filter((episode) => episode.date && episode.date !== '—');
+---
+
+<Layout title="Timeline — The Architecture of Survival" description="Dated breakthroughs from the Season 1 map.">
+  <p class="kicker">Master timeline</p>
+  <h1>Breakthrough dates</h1>
+  <p class="dek">Dates mark first discovery, invention, or major demonstration — not mass adoption.</p>
+  <ol class="catalog">
+    {dated.map((episode) => (
+      <li>
+        <a href={withBase(`/episodes/season-01/${episode.slug}`)}>
+          <span>{episode.date} — {episode.title}</span>
+          <small>{episode.logline}</small>
+        </a>
+      </li>
+    ))}
+  </ol>
+</Layout>

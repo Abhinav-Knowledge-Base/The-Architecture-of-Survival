@@ -1,0 +1,34 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { LIFELINE_SECTIONS } from '../lib/markdown';
+import { withBase } from '../lib/base';
+---
+
+<Layout title="How to read — The Architecture of Survival">
+  <p class="kicker">How to read</p>
+  <h1>Discovery, invention, field</h1>
+  <p class="dek">Season 1 maps breakthroughs across scientific fields. Later seasons dedicate a whole volume to one field.</p>
+
+  <section>
+    <h2>Discovery</h2>
+    <p class="note">Finding what already exists in nature — a law, a microbe, an element, a structure.</p>
+  </section>
+  <section>
+    <h2>Invention</h2>
+    <p class="note">Building a new tool, method, or machine — a vaccine, an engine, a transistor, a fertiliser process.</p>
+  </section>
+  <section>
+    <h2>Implementation</h2>
+    <p class="note">Making the result reach people at scale — grids, clinics, factories, networks.</p>
+  </section>
+
+  <h2>The eight parts of an episode</h2>
+  <ol class="catalog plain">
+    {LIFELINE_SECTIONS.map((section) => (
+      <li><span>{section}</span></li>
+    ))}
+  </ol>
+
+  <h2>Order</h2>
+  <p><a href={withBase('/seasons/season-01')}>The Map</a> → Cosmos → Medicine → Food → Machines → Computing → Chemistry.</p>
+</Layout>

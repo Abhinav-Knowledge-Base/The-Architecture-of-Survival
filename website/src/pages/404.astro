@@ -1,0 +1,9 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { withBase } from '../lib/base';
+---
+
+<Layout title="Not found — The Architecture of Survival">
+  <h1>That page is not in the series.</h1>
+  <p class="dek"><a href={withBase('/seasons/season-01')}>Open The Map</a></p>
+</Layout>

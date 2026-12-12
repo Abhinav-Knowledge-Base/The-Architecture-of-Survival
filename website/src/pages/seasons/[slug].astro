@@ -1,0 +1,33 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getSeriesSeason, getSeriesSeasons } from '../../lib/seasons';
+import { withBase } from '../../lib/base';
+
+export function getStaticPaths() {
+  return getSeriesSeasons().map((season) => ({ params: { slug: season.slug } }));
+}
+
+const { slug } = Astro.params;
+const series = getSeriesSeason(slug as string);
+if (!series) throw new Error(`Unknown season: ${slug}`);
+---
+
+<Layout title={`${series.title} — The Architecture of Survival`} description={series.dek}>
+  <p class="kicker">Season {series.order}</p>
+  <h1>{series.title}</h1>
+  <p class="dek">{series.dek}</p>
+  {series.episodes.length === 0 ? (
+    <p class="note">Episode list is planned. Deep prose for this field season is still being written. Start with <a href={withBase('/seasons/season-01')}>The Map</a>.</p>
+  ) : (
+    <ol class="catalog">
+      {series.episodes.map((episode) => (
+        <li>
+          <a href={withBase(`/episodes/${series.slug}/${episode.slug}`)}>
+            <span>{episode.field ? `${episode.field} · ` : ''}{episode.date !== '—' ? `${episode.date} · ` : ''}{episode.title}</span>
+            <small>{episode.logline}</small>
+          </a>
+        </li>
+      ))}
+    </ol>
+  )}
+</Layout>

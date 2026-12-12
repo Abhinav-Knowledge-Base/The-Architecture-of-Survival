@@ -1,0 +1,66 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getSeriesSeasons } from '../lib/seasons';
+import { withBase } from '../lib/base';
+
+const seasons = getSeriesSeasons();
+const map = seasons.find((season) => season.slug === 'season-01');
+const first = map?.episodes[0];
+const written = seasons.reduce((n, season) => n + season.episodes.length, 0);
+const fields = [
+  { name: 'Cosmos & physics', season: 'season-02' },
+  { name: 'Medicine', season: 'season-03' },
+  { name: 'Food & agriculture', season: 'season-04' },
+  { name: 'Machines & energy', season: 'season-05' },
+  { name: 'Computing', season: 'season-06' },
+  { name: 'Chemistry & materials', season: 'season-07' },
+];
+---
+
+<Layout
+  title="The Architecture of Survival"
+  description="Discoveries and inventions across scientific fields — first as a map, then as deep seasons dedicated to each domain."
+>
+  <p class="kicker">Documentary</p>
+  <h1>The Architecture of Survival</h1>
+  <p class="dek">Discoveries and inventions that remade what humans can know, build, heal, feed, and compute — surveyed by field, then told in depth one domain at a time.</p>
+  <p class="actions">
+    {first && <a class="button" href={withBase(`/episodes/season-01/${first.slug}`)}>Start with the method</a>}
+    <a class="button quiet" href={withBase('/seasons/season-01')}>Open The Map</a>
+  </p>
+  <dl class="facts">
+    <div><dt>Seasons</dt><dd>{seasons.length}</dd></div>
+    <div><dt>Map dossiers</dt><dd>{map?.episodes.length ?? 0}</dd></div>
+    <div><dt>Episodes written</dt><dd>{written}</dd></div>
+    <div><dt>Deep fields</dt><dd>6</dd></div>
+  </dl>
+
+  <section id="fields">
+    <h2>Fields on the Map</h2>
+    <p class="note">Season 1 covers the basics of each. Later seasons go long inside one field.</p>
+    <ul class="part-grid">
+      {fields.map((field) => (
+        <li>
+          <a href={withBase(`/seasons/${field.season}`)}>
+            <span>{field.name}</span>
+            <small>Deep season</small>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section id="seasons">
+    <h2>Watch in this order</h2>
+    <ol class="catalog">
+      {seasons.map((season) => (
+        <li>
+          <a href={withBase(`/seasons/${season.slug}`)}>
+            <span>Season {season.order}: {season.title}</span>
+            <small>{season.dek} {season.episodes.length} episodes written.</small>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Layout>

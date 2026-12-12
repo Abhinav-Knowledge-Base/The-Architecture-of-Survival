@@ -1,0 +1,39 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { getAllSeriesEpisodes, getSeriesEpisode } from '../../../lib/seasons';
+import { parseMarkdown } from '../../../lib/markdown';
+import { withBase } from '../../../lib/base';
+
+export function getStaticPaths() {
+  return getAllSeriesEpisodes().map((episode) => ({
+    params: { season: episode.seasonSlug, slug: episode.slug },
+  }));
+}
+
+const { season, slug } = Astro.params;
+const episode = getSeriesEpisode(season as string, slug as string);
+if (!episode) throw new Error(`Missing episode ${season}/${slug}`);
+
+const { html, toc } = parseMarkdown(episode.body);
+---
+
+<Layout title={`${episode.title} — The Architecture of Survival`} description={episode.logline}>
+  <p class="kicker"><a href={withBase(`/seasons/${episode.seasonSlug}`)}>{episode.seasonTitle}</a></p>
+  <h1>{episode.title}</h1>
+  <p class="dek">{episode.field ? `${episode.field}. ` : ''}{episode.date !== '—' ? `${episode.date}. ` : ''}{episode.logline}</p>
+  <div class="reader-layout reader">
+    {toc.length > 0 && (
+      <aside class="reader-sidebar">
+        <p class="index-label">On this page</p>
+        <ul class="toc">
+          {toc.map((item) => (
+            <li class={item.level === 3 ? 'nested' : ''}>
+              <a href={`#${item.id}`}>{item.text}</a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )}
+    <article class="reader-main prose" set:html={html} />
+  </div>
+</Layout>

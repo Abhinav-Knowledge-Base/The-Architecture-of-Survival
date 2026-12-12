@@ -1,0 +1,118 @@
+export interface SeriesEpisode {
+  seasonSlug: string;
+  seasonTitle: string;
+  seasonOrder: number;
+  slug: string;
+  number: number;
+  title: string;
+  date: string;
+  field: string;
+  logline: string;
+  body: string;
+}
+
+export interface SeriesSeason {
+  slug: string;
+  title: string;
+  order: number;
+  dek: string;
+  episodes: SeriesEpisode[];
+}
+
+const SEASON_META: Record<string, { title: string; order: number; dek: string }> = {
+  'season-01': {
+    title: 'The Map',
+    order: 1,
+    dek: 'Basics across cosmos, chemistry, medicine, food, machines, and computing — a survey of discoveries and inventions.',
+  },
+  'season-02': {
+    title: 'Cosmos and Physics',
+    order: 2,
+    dek: 'Astronomy, gravity, relativity, cosmology, and the measurement of the universe.',
+  },
+  'season-03': {
+    title: 'Medicine and Public Health',
+    order: 3,
+    dek: 'Germs, vaccines, antibiotics, sanitation, surgery, and the modern clinic.',
+  },
+  'season-04': {
+    title: 'Food and Agriculture',
+    order: 4,
+    dek: 'Fertilisers, high-yield crops, cold chains, and feeding billions.',
+  },
+  'season-05': {
+    title: 'Machines and Energy',
+    order: 5,
+    dek: 'Steam, engines, electrification, and industrial power.',
+  },
+  'season-06': {
+    title: 'Computing and Information',
+    order: 6,
+    dek: 'Semiconductors, computers, networks, and software.',
+  },
+  'season-07': {
+    title: 'Chemistry and Materials',
+    order: 7,
+    dek: 'The periodic table, synthesis, polymers, metals, and modern materials.',
+  },
+};
+
+const files = import.meta.glob('../../../seasons/season-0{1,2,3,4,5,6,7}/episodes/*.md', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+}) as Record<string, string>;
+
+function parseEpisode(filePath: string, raw: string): SeriesEpisode {
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  const meta = match?.[1] ?? '';
+  const body = (match?.[2] ?? raw).trim();
+  const read = (key: string) => meta.match(new RegExp(`^${key}:\\s*(.+)$`, 'm'))?.[1]?.trim() ?? '';
+  const parts = filePath.replace(/\\/g, '/').split('/');
+  const seasonSlug = parts[parts.length - 3];
+  const filename = parts[parts.length - 1] ?? filePath;
+  const season = SEASON_META[seasonSlug];
+  return {
+    seasonSlug,
+    seasonTitle: season?.title ?? seasonSlug,
+    seasonOrder: season?.order ?? 99,
+    slug: filename.replace(/^\d+-/, '').replace(/\.md$/, ''),
+    number: Number(read('number') || 0),
+    title: read('title'),
+    date: read('date'),
+    field: read('field'),
+    logline: read('logline'),
+    body,
+  };
+}
+
+export function getSeriesSeasons(): SeriesSeason[] {
+  const bySeason = new Map<string, SeriesEpisode[]>();
+  for (const [path, raw] of Object.entries(files)) {
+    const episode = parseEpisode(path, raw);
+    const list = bySeason.get(episode.seasonSlug) ?? [];
+    list.push(episode);
+    bySeason.set(episode.seasonSlug, list);
+  }
+  return Object.entries(SEASON_META)
+    .map(([slug, meta]) => ({
+      slug,
+      title: meta.title,
+      order: meta.order,
+      dek: meta.dek,
+      episodes: (bySeason.get(slug) ?? []).sort((a, b) => a.number - b.number),
+    }))
+    .sort((a, b) => a.order - b.order);
+}
+
+export function getSeriesSeason(slug: string): SeriesSeason | undefined {
+  return getSeriesSeasons().find((season) => season.slug === slug);
+}
+
+export function getSeriesEpisode(seasonSlug: string, slug: string): SeriesEpisode | undefined {
+  return getSeriesSeason(seasonSlug)?.episodes.find((episode) => episode.slug === slug);
+}
+
+export function getAllSeriesEpisodes(): SeriesEpisode[] {
+  return getSeriesSeasons().flatMap((season) => season.episodes);
+}
