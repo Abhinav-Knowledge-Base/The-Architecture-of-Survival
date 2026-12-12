@@ -2,7 +2,7 @@
 title: Kepler’s ellipses
 number: 2
 date: 1609–1619
-field: Cosmos & physics
+field: Astrophysics & the cosmos
 logline: Kepler replaced circular heavenly ideals with ellipses and area laws — the bridge from Copernicus to Newton.
 ---
 
@@ -16,7 +16,7 @@ Circular orbits and equants still strained against precise observations.
 
 ## The breakthrough
 
-Kepler’s three laws: ellipses, equal areas in equal times, and the period-distance relation.
+Kepler’s three laws: ellipses, equal areas in equal times, and the period-distance relation. Kinematics first; Newton later supplies dynamics.
 
 ## How it reaches people
 
@@ -28,7 +28,7 @@ Level 1: Keplerian orbits describe planets to high accuracy in the classical lim
 
 ## Common confusion
 
-Kepler did not yet have Newton’s force law; he had the kinematics Newton would explain.
+Kepler already had Newton’s force law. He had the paths; Newton gave the cause.
 
 ## Deepens
 
@@ -36,4 +36,4 @@ Season 1 episodes 1–2.
 
 ## Baton
 
-Next planned: Galileo’s instruments.
+Next: Galileo’s instruments — seeing what the ideal sky forbade.
