@@ -1,0 +1,12 @@
+---
+description: Git commit identity and message rules — never Cursor Agent
+alwaysApply: true
+---
+
+# Git commits
+
+- Author and committer must be **Abhinav Jha \<abhinavjha.sde@gmail.com\>** only (or the repo’s existing Abhinav SDE git user).
+- **Never** add `Co-authored-by`, Cursor Agent, Grok Build, `cursoragent@cursor.com`, or any Cursor/automation identity to commits.
+- Prefer commit message **`initial`** unless the user asks for a different message.
+- After any `git commit`, if a Cursor co-author trailer was injected, strip it (e.g. `git filter-branch` / message rewrite) **before** push.
+- Do not use `thehumantouche` or other accounts as commit author.
