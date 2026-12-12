@@ -1,17 +1,36 @@
 # Season 6 — Computing and Information
 
-Deep field season. Expands Season 1 episodes 18–20.
+How logic, silicon, stored programs, and packet networks remade what machines can remember and share — and what computation still cannot do.
 
-## Planned episodes
+Deepens Season 1 Map episodes 18–20.
 
-| # | Episode | Deepens Map |
-|---|---|---|
-| 1 | Logic before silicon | 19 |
-| 2 | Turing and computability | 19 |
-| 3 | From tubes to transistor | 18 |
-| 4 | The integrated circuit | 18 |
-| 5 | Stored programs and architectures | 19 |
-| 6 | Software as invention | 19 |
-| 7 | Packet networks | 20 |
-| 8 | The Web and the public Internet | 20 |
-| 9 | What computation still cannot do | 18–20 |
+## Arc A — Logic before the chip
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 1 | Logic before silicon | antiquity–1930s | 19 |
+| 2 | Turing and computability | 1936 onward | 19 |
+
+## Arc B — From tubes to chips
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 3 | From tubes to transistor | 1900s–1947 | 18 |
+| 4 | The integrated circuit | 1958 onward | 18 |
+
+## Arc C — Programs and software
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 5 | Stored programs and architectures | 1940s onward | 19 |
+| 6 | Software as invention | 1950s onward | 19 |
+
+## Arc D — Networks and honesty
+
+| # | Episode | Date | Deepens Map |
+|---|---|---|---|
+| 7 | Packet networks | 1960s onward | 20 |
+| 8 | The Web and the public Internet | 1989 onward | 20 |
+| 9 | What computation still cannot do | — | 18–20 |
+
+Episodes live in [episodes/](episodes/).
