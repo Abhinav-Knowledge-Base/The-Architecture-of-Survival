@@ -16,7 +16,7 @@ Mendel’s factors needed a cellular address; cytologists saw chromosomes withou
 
 ## The breakthrough
 
-1910s–1920s: Drosophila mapping, linkage, and chromosomal theory (Morgan, Sturtevant, Bridges, Muller) made genes countable objects.
+Sutton–Boveri chromosomal theory, then Morgan, Sturtevant, Bridges, and Muller: Drosophila linkage maps made genes loci on chromosomes. Beadle and Tatum (1941) tied genes to enzymes.
 
 ## How it reaches people
 

@@ -16,7 +16,7 @@ Factories and farms released wastes that seemed to vanish into air, water, and s
 
 ## The breakthrough
 
-Mid-20th c. onward: Silent Spring–era awareness, dose–response science, and biomonitoring of persistent pollutants.
+Dose–response studies, biomagnification in food chains, and nutrient overload in waters. Carson’s *Silent Spring* (1962) made that evidence public.
 
 ## How it reaches people
 
@@ -28,7 +28,7 @@ Level 1: many pollutants harm organisms at measured doses. Level 2: regulation r
 
 ## Common confusion
 
-Natural equals safe. Dose and exposure matter for both natural and synthetic agents.
+A small release is harmless if the dose at the pipe is low. Persistent chemicals concentrate along food chains, far from the source.
 
 ## Deepens
 

@@ -3,32 +3,32 @@ title: Risk, insurance, and safety
 number: 9
 date: 20th c.
 field: Statistics & risk
-logline: Actuarial science and safety engineering priced and reduced hazards with frequency data.
+logline: Actuaries, insurers, and safety codes priced pooled hazard without abolishing it.
 ---
 
 ## Where it sits
 
-Implementation — risk as a managed commodity.
+Implementation — uncertainty turned into a premium, a code, and a safety factor.
 
 ## The problem before
 
-Industrial and financial losses looked like bad luck without pooling and rates.
+A ship, a worker, or a bridge fails one at a time. Without pooling and a design margin, each loss is only a story.
 
 ## The breakthrough
 
-Actuarial tables, safety standards, and probabilistic risk assessment in engineering.
+Twentieth-century actuarial practice, workers’ compensation, engineering safety factors, and probabilistic risk assessment in complex plants. Insurance spreads a loss under stated assumptions. It does not remove the hazard. Rare events still break models whose tails were too kind.
 
 ## How it reaches people
 
-Through premiums, building codes, and workplace rules.
+Through premiums, building codes, and the regulation of industries that must say how unlikely a failure is supposed to be.
 
 ## What the evidence supports
 
-Level 1–2: insurance and safety regimes correlate with fewer some classes of harm.
+Level 1: insurance markets and safety codes are established institutions. Level 2: tail risk and wrong assumptions still defeat both.
 
 ## Common confusion
 
-Risk numbers remove politics. Acceptable risk is always partly a value choice.
+An insured risk has been prevented. It has been priced and shared. The hazard remains, and the model can be wrong in the tail.
 
 ## Deepens
 

@@ -3,32 +3,32 @@ title: Shannon and information
 number: 10
 date: 1948
 field: Communications
-logline: Shannon’s information theory gave bits a mathematical meaning and set limits on clean communication.
+logline: Shannon measured information as a quantity and set limits on reliable communication in noise.
 ---
 
 ## Where it sits
 
-Discovery — the maths of messages.
+Discovery — a mathematical account of messages, separate from their meaning.
 
 ## The problem before
 
-Engineers lacked a theory of noise, capacity, and coding independent of the medium.
+Engineers improved wires and codes without a general limit on what noise allows through.
 
 ## The breakthrough
 
-1948: Shannon’s framework for entropy, channel capacity, and coding.
+1948: Shannon’s “A Mathematical Theory of Communication.” The bit, entropy, and channel capacity. Meaning was set aside on purpose; the theorem bounded reliable transmission.
 
 ## How it reaches people
 
-Through compression, error-correcting codes, and digital design everywhere.
+Through compression, error-correcting codes, and every digital system designed against a capacity limit.
 
 ## What the evidence supports
 
-Level 1: information theory is foundational engineering maths. Level 2: digital media assume its limits.
+Level 1: information theory is foundational communications mathematics. Level 2: digital media are engineered inside its bounds.
 
 ## Common confusion
 
-A bit is only computer slang. It is a unit of distinguishing uncertainty.
+Information theory is a theory of meaning, or “data” as a vague asset. Shannon measured distinguishable signals, and bracketed what they signify.
 
 ## Deepens
 

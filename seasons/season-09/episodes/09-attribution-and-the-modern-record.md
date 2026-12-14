@@ -24,7 +24,7 @@ Through IPCC-style assessments that separate detection from attribution with sta
 
 ## What the evidence supports
 
-Level 1–2: human influence on recent warming is established at high confidence in mainstream assessments.
+Level 1: greenhouse gases are the dominant cause of observed warming since the mid-twentieth century. Level 2: attribution of many local extremes is newer and has to be done event by event.
 
 ## Common confusion
 

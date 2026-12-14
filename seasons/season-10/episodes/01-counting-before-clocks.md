@@ -16,7 +16,7 @@ Shared work and ritual needed schedules without portable precision clocks.
 
 ## The breakthrough
 
-This episode is the foil. Astronomical and hydraulic timekeeping preceded spring-driven accuracy.
+This episode is the foil. The breakthrough is precision timekeeping — understood against sundials, water clocks, and calendars that already scheduled public life.
 
 ## How it reaches people
 

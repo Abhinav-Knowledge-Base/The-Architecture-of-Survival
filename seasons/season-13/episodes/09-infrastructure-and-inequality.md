@@ -3,32 +3,32 @@ title: Infrastructure and inequality
 number: 9
 date: 20th c.
 field: Civil infrastructure
-logline: Who gets clean water, transit, and flood protection is a distribution problem, not only a technical one.
+logline: Pipes, floodwalls, and highways distribute risk according to who is connected and who is maintained.
 ---
 
 ## Where it sits
 
-Honesty — access as politics.
+Honesty — the network map as a political fact.
 
 ## The problem before
 
-Average capacity can rise while neighbourhoods stay disconnected or overburdened.
+A triumph-of-engineering story hides districts with intermittent water, unpaved access, and floodwalls on the other bank.
 
 ## The breakthrough
 
-No single device — civil rights, planning, and budgeting fights over siting and service.
+There is no technical breakthrough here. The record is siting and upkeep: municipal water that reached some streets and not others, and twentieth-century highways whose routes cut through poorer neighbourhoods.
 
 ## How it reaches people
 
-Through maps of service deserts and over-policed corridors.
+Through utility maps, informal settlements, and the health gap between households on the network and households off it.
 
 ## What the evidence supports
 
-Level 2: disparities in exposure and access are widely documented across cities.
+Level 1: access to water, sanitation, and transport is unequal and measured. Level 2: those gaps track health and income.
 
 ## Common confusion
 
-Infrastructure is apolitical concrete. Placement and pricing are political choices.
+Once the engineering exists, access follows. Capital, law, and maintenance decide who receives the service.
 
 ## Deepens
 

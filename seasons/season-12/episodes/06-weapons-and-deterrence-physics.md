@@ -3,32 +3,32 @@ title: Weapons and deterrence physics
 number: 6
 date: 1940s onward
 field: Nuclear science & energy
-logline: Fission and fusion weapons created a new category of destruction and a precarious strategic balance.
+logline: Fission weapons, then thermonuclear ones, made deterrence and arms control the political sequel of the nucleus.
 ---
 
 ## Where it sits
 
-Invention — nuclear explosives and deterrence logic.
+Military implementation — the same nuclear physics, a different purpose and legal regime.
 
 ## The problem before
 
-Conventional explosives could not threaten civilisations in a single strike.
+By 1939, states already understood fission as a possible explosive. Nothing in the physics kept that path unused.
 
 ## The breakthrough
 
-1940s fission weapons; later thermonuclear designs; deterrence doctrines built on mutual vulnerability.
+Wartime projects produced fission weapons, used in war in 1945. Thermonuclear weapons in the 1950s enlarged the stakes. Deterrence doctrines and arms-control treaties then tried to live with a stock that could not be uninvented.
 
 ## How it reaches people
 
-Through military establishments and arms-control treaties that treat warheads as counted objects.
+Through strategy, alliance politics, and treaties that count warheads and tests rather than celebrate them.
 
 ## What the evidence supports
 
-Level 1: nuclear weapons exist and have been used in war twice. Level 2: deterrence claims remain debated.
+Level 1: nuclear weapons were built and used in war. Level 2–3: whether deterrence prevented a wider war remains disputed.
 
 ## Common confusion
 
-This series celebrates weapons. It documents the physics and refuses to treat them as ordinary tools.
+A power reactor is a bomb on a slow fuse, or weapons are a separate science. Reactors and weapons share nuclear physics and diverge in purpose, engineering, and law.
 
 ## Deepens
 

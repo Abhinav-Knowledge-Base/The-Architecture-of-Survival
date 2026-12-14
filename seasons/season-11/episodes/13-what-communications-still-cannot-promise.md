@@ -3,32 +3,32 @@ title: What communications still cannot promise
 number: 13
 date: —
 field: Communications
-logline: Bandwidth does not guarantee truth, attention, privacy, or equal access.
+logline: A reliable channel still cannot promise truth, privacy, attention, or equal reach.
 ---
 
 ## Where it sits
 
-Honesty episode — limits of connection.
+Method closing of the communications field season.
 
 ## The problem before
 
-Faster pipes tempt people to treat every social ill as a missing app.
+A history of faster pipes can hide what a clean channel does not settle.
 
 ## The breakthrough
 
-No breakthrough — a list of remaining failures: misinformation dynamics, surveillance, and exclusion.
+There is no final breakthrough here. Name the opens: trust, privacy, unequal access, and the gap Shannon left on purpose between a delivered signal and a true message.
 
 ## How it reaches people
 
-Through policy and design debates that sit outside channel capacity.
+Through policy, design, and institutions — and through the refusal to treat Season 11 as the end of understanding.
 
 ## What the evidence supports
 
-Level 2–3: connectivity correlates with many gains; causation for social outcomes is contested.
+Level 1: communication systems scaled where capital and spectrum reached. Level 1: censorship, surveillance, outages, and exclusion persist.
 
 ## Common confusion
 
-More communication always improves understanding. It can also amplify noise and harm.
+More communication always improves understanding. A channel can be excellent and the message still false, or still unavailable.
 
 ## Deepens
 
@@ -36,4 +36,4 @@ Season 1 episode 24.
 
 ## Baton
 
-Season 11 closes; nuclear science is Season 12.
+Season 11 ends. Open Season 12 — Nuclear Science and Energy — or return to The Map.

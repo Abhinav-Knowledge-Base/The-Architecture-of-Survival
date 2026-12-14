@@ -16,7 +16,7 @@ Trade and science drowned in incompatible local units.
 
 ## The breakthrough
 
-French metric reforms; later SI that ties units to physical constants where possible.
+French metric reforms from the 1790s; the SI; and the 2019 redefinition that realises the base units from fixed constants rather than a metal artefact.
 
 ## How it reaches people
 

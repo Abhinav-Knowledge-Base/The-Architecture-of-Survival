@@ -3,32 +3,32 @@ title: Chance before probability
 number: 3
 date: pre-17th c.
 field: Statistics & risk
-logline: Gamblers and merchants reasoned about chance long before probability had axioms.
+logline: Dice, lots, and merchant risk were ancient; a general theory of chance was not.
 ---
 
 ## Where it sits
 
-Discovery baseline — informal uncertainty.
+Baseline — lived uncertainty before a mathematics of expectation.
 
 ## The problem before
 
-People faced dice and risk without a shared mathematics of likelihood.
+People divided stakes, insured voyages, and threw dice without a shared rule for a fair price of risk.
 
 ## The breakthrough
 
-This episode is the foil. Practical odds-talk preceded Fermat–Pascal correspondence.
+This episode is the foil. Games and commercial risk-sharing long predated Pascal and Fermat. What was missing was a theory that could travel beyond the table and the contract.
 
 ## How it reaches people
 
-Through games and trade that priced uncertainty informally.
+Through gambling, lot-casting, and maritime loans that priced danger by custom.
 
 ## What the evidence supports
 
-Level 1–2: historical gambling and insurance practices predate formal theory.
+Level 1: games of chance and risk-sharing contracts are historically widespread. Level 2: craft odds are not the same thing as a general theorem.
 
 ## Common confusion
 
-Probability invented risk. Risk was lived; probability organised it.
+Nobody could think quantitatively about luck before a textbook. Gamblers and underwriters had craft. They lacked a mathematics others could check.
 
 ## Deepens
 

@@ -16,7 +16,7 @@ Blending inheritance ideas could not explain why traits skip generations or reap
 
 ## The breakthrough
 
-This episode is the foil. Practical breeding and speculative heredity theories piled up; a counting experiment was still missing.
+This episode is the foil. The breakthrough is Mendel’s ratios — understood against breeding practice, blending theories, and cell studies that still lacked a count.
 
 ## How it reaches people
 

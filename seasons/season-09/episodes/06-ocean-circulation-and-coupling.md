@@ -24,7 +24,7 @@ Through fisheries, shipping routes, and seasonal outlooks that track ocean state
 
 ## What the evidence supports
 
-Level 1: measured currents and heat content. Level 2: coupling explains major variability modes.
+Level 1: measured currents, and oceans taking up most of the extra heat. Level 2: coupling explains modes such as El Niño; the timing of overturning changes under warming stays uncertain.
 
 ## Common confusion
 

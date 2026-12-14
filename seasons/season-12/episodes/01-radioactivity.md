@@ -3,32 +3,32 @@ title: Radioactivity
 number: 1
 date: 1896 onward
 field: Nuclear science & energy
-logline: Becquerel and the Curies found that some matter emits penetrating rays on its own.
+logline: Becquerel and the Curies found that some atoms emit rays on their own.
 ---
 
 ## Where it sits
 
-Discovery — unstable nuclei announce themselves.
+Opening discovery of the nuclear season — spontaneous radiation, before anyone had a nucleus to put it in.
 
 ## The problem before
 
-Atoms were supposed to be permanent bricks; spontaneous rays violated that comfort.
+Atoms were treated as permanent. Nothing in chemistry predicted matter that exposes a plate in the dark.
 
 ## The breakthrough
 
-1896 Becquerel; Curies isolate radioactive elements; rays classified as alpha, beta, gamma.
+1896: Becquerel’s uranium salts fogged photographic plates without light. The Curies isolated polonium and radium. The emissions were sorted into alpha, beta, and gamma rays.
 
 ## How it reaches people
 
-Through physics labs and early medical experiments with radioactive sources.
+Through physics laboratories first, then early medical uses of radioactive sources — and through burns that showed the rays were not a curiosity.
 
 ## What the evidence supports
 
-Level 1: radioactivity is measurable. Level 2: it opened nuclear physics as a field.
+Level 1: radioactivity is measured and repeatable. Level 2: it opened nuclear physics as a field.
 
 ## Common confusion
 
-Radioactivity was invented in weapons labs. It was found in pitchblende first.
+Radioactivity was invented for weapons, or discovered as fission. It was found in the laboratory in 1896, decades before reactors or bombs.
 
 ## Deepens
 

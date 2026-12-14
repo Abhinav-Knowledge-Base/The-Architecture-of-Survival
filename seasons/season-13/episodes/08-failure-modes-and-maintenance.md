@@ -3,32 +3,32 @@ title: Failure modes and maintenance
 number: 8
 date: 20th c.
 field: Civil infrastructure
-logline: Bridges, pipes, and grids fail from fatigue, corrosion, and deferred maintenance — not only drama.
+logline: Fatigue, corrosion, scour, and deferred maintenance bring structures down as surely as a bad design.
 ---
 
 ## Where it sits
 
-Honesty — infrastructure as a decaying stock.
+Honesty — infrastructure as a stock that decays.
 
 ## The problem before
 
-Building gets applause; upkeep is invisible until collapse.
+Opening day gets the ceremony. The second decade gets the rust, the traffic the code did not assume, and the budget cut.
 
 ## The breakthrough
 
-Inspection regimes, redundancy, and asset management as engineering disciplines.
+Failure investigation became part of the art. Tacoma Narrows in 1940, the Silver Bridge in 1967, scour at piers, fatigue, and corroding reinforcement taught specific lessons. Inspection regimes and redundancy are the practical reply. Maintenance is the second construction.
 
 ## How it reaches people
 
-Through public works budgets that compete with new ribbon-cuttings.
+Through public-works budgets that compete with new ribbon-cuttings, and through closures that arrive before a collapse if the inspection is real.
 
 ## What the evidence supports
 
-Level 1: failure investigations document neglect and design flaws. Level 2: maintenance debt is measurable.
+Level 1: major collapses are documented and investigated. Level 2: deferred maintenance is a slow failure mode with a measurable backlog.
 
 ## Common confusion
 
-Modern materials do not need care. They need scheduled care more, not less.
+Structures fail only in earthquakes and storms. Many failures are neglect, corrosion, and a load the original design no longer matches.
 
 ## Deepens
 

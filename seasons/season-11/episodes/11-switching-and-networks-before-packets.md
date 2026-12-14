@@ -3,32 +3,32 @@ title: Switching and networks before packets
 number: 11
 date: mid-20th c.
 field: Communications
-logline: Circuit switching and electromechanical exchanges built phone networks before packet internets.
+logline: Circuit switching built planetary telephone networks by reserving a path for each call.
 ---
 
 ## Where it sits
 
-Invention — connection as a temporary circuit.
+Invention — the switched telephone plant that packets would later share and then remake.
 
 ## The problem before
 
-Point-to-point wires could not scale to millions of subscribers.
+A wire between every pair of people cannot scale. Early exchanges still needed an operator for every connection.
 
 ## The breakthrough
 
-Automatic exchanges and circuit-switched telephony that reserved a path for a call.
+Automatic exchanges, then electronic switching by the 1960s. A call held a circuit for its whole duration — efficient for voice, wasteful for bursty data.
 
 ## How it reaches people
 
-Through national phone companies that sold dial tone as a utility.
+Through national telephone companies that sold dial tone as a public utility.
 
 ## What the evidence supports
 
-Level 1: circuit switching ran global telephony. Level 2: its limits pushed packet research.
+Level 1: circuit-switched networks carried global telephony. Level 2: their limits are what packet research was built against.
 
 ## Common confusion
 
-The Internet invented networking. Phone networks were already planetary machines.
+Networking begins with the Internet. Continental telephone networks were already switched machines.
 
 ## Deepens
 

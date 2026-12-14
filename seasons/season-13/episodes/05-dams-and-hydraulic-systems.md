@@ -3,32 +3,32 @@ title: Dams and hydraulic systems
 number: 5
 date: 19th–20th c.
 field: Civil infrastructure
-logline: Large dams stored water, made power, and remade rivers — with ecological and social costs.
+logline: Large dams stored irrigation, power, and flood control in one structure — and stored downstream risk with them.
 ---
 
 ## Where it sits
 
-Invention and implementation — controlling water at basin scale.
+Implementation — rivers treated as engineered storage.
 
 ## The problem before
 
-Irrigation, flood control, and hydropower needed storage beyond local ponds.
+Farmers, mills, and cities wanted the same river to be gentle, full, and on time. An unregulated river will not do all three.
 
 ## The breakthrough
 
-Industrial-era dams and canal systems that treat rivers as engineered reservoirs.
+Embankment, gravity, and arch dams at a new scale, Hoover Dam among the emblems. Hydropower, irrigation, water supply, and flood storage shared one wall, one spillway, and one set of people downstream.
 
 ## How it reaches people
 
-Through electricity, farms, and cities downstream of controlled rivers.
+Through electricity, irrigated harvests, and floodplains that behave only while the dam and its operating rules hold.
 
 ## What the evidence supports
 
-Level 1: dams deliver power and water. Level 2: displacement and ecology create lasting harms.
+Level 1: twentieth-century dams remade regional water and power. Level 1: displacement, sediment, and dam failures are part of the same record.
 
 ## Common confusion
 
-Dams are purely green energy. Hydropower is low-carbon with site-specific damage.
+A dam is a permanent lake behind a wall. It is a machine with a design flood, a sediment load, and a life.
 
 ## Deepens
 

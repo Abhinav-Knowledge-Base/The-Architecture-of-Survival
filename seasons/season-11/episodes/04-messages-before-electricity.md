@@ -3,32 +3,32 @@ title: Messages before electricity
 number: 4
 date: pre-1830s
 field: Communications
-logline: Couriers, optical telegraphs, and signal fires moved urgent news at the speed of horse and line-of-sight.
+logline: Couriers and optical telegraphs moved urgent news at the speed of horses and hilltop sightlines.
 ---
 
 ## Where it sits
 
-Invention baseline — distance messaging without wires.
+Baseline before the wire — organised distance messaging without electricity.
 
 ## The problem before
 
-Armies and markets needed faster news than sailing ships and riders could guarantee.
+States and markets needed news faster than a ship, and more reliable than a rumour.
 
 ## The breakthrough
 
-Semaphore chains and courier networks that encoded messages across hilltops and roads.
+This episode is the foil. Postal relays and optical telegraphs, Chappe’s semaphore from the 1790s among them, already carried state messages in hours — and stopped at dark, fog, and the horizon.
 
 ## How it reaches people
 
-Through states that paid for signal lines in war and administration.
+Through war departments and administrations that paid for towers, riders, and schedules.
 
 ## What the evidence supports
 
-Level 1: optical telegraph systems operated in Europe. Level 2: they previewed networked messaging.
+Level 1: optical telegraph lines operated in Europe. Level 2: they previewed the idea of a networked, encoded message.
 
 ## Common confusion
 
-Instant messaging began with the smartphone. Instant (for the era) began with flags and towers.
+Nothing faster than a horse existed before Morse. Semaphore chains already beat the rider, inside the limits of weather and line of sight.
 
 ## Deepens
 

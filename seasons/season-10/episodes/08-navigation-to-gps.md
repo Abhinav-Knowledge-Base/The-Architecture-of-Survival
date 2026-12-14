@@ -16,7 +16,7 @@ Ships and later aircraft could not know longitude or position without hard metho
 
 ## The breakthrough
 
-Marine chronometers; radio navigation; GPS and sibling GNSS that broadcast time for trilateration.
+Marine chronometers and lunar distances; radio navigation; GPS, first orbited in the 1970s, broadcasting time so a receiver can range several satellites.
 
 ## How it reaches people
 

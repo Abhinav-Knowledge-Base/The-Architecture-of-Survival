@@ -16,7 +16,7 @@ Continental fits and fossil matches lacked a driving process that physicists wou
 
 ## The breakthrough
 
-1912 Wegener; 1950s–1960s paleomagnetism, mid-ocean ridges, and plate kinematics made mobility mainstream.
+1912: Wegener’s drift. By the late 1960s, seafloor spreading, magnetic stripes, and plate kinematics had made mobility mainstream.
 
 ## How it reaches people
 
@@ -28,7 +28,7 @@ Level 1: seafloor ages and quake belts fit plates. Level 2: tectonics reorganise
 
 ## Common confusion
 
-Wegener proved plates alone. He proposed drift; mid-century oceanography supplied the engine.
+Wegener proved plate tectonics in 1912. He proposed continental drift; seafloor spreading and magnetic stripes later supplied the plate mechanism.
 
 ## Deepens
 

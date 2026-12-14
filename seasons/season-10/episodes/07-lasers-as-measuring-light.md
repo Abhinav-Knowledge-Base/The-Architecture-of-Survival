@@ -16,7 +16,7 @@ Ordinary lamps were too incoherent for interferometric precision at scale.
 
 ## The breakthrough
 
-1960 laser demonstration; then interferometers, LIDAR, and laser standards for length.
+1960: Maiman’s ruby laser; then interferometers, lidar, and frequency combs that link optical frequencies to atomic clocks.
 
 ## How it reaches people
 
@@ -24,11 +24,11 @@ Through surveying, manufacturing, medicine, and labs that cut and measure with b
 
 ## What the evidence supports
 
-Level 1: lasers enable precision ranging and surgery. Level 2: they redefine practical length metrology.
+Level 1: lasers measure length, distance, and frequency beyond what incoherent lamps allow. Level 2: they are how laboratories realise the metre and optical frequencies.
 
 ## Common confusion
 
-Lasers are only weapons or pointers. Most economic use is measurement and processing.
+Lasers are only weapons or pointers. In metrology they are coherent rulers for distance, frequency, and machining.
 
 ## Deepens
 

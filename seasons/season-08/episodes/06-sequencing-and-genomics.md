@@ -12,7 +12,7 @@ Invention and implementation — reading DNA at scale.
 
 ## The problem before
 
-Genes were mapped abstractly; reading every base of an organism was unthinkable.
+Genes were mapped as loci; reading every base of a large organism was still out of reach.
 
 ## The breakthrough
 

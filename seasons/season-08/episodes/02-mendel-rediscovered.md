@@ -16,7 +16,7 @@ Darwin’s generation lacked a workable hereditary mechanism; blending seemed to
 
 ## The breakthrough
 
-1865 work ignored, then 1900: Correns, de Vries, and von Tschermak independently recovered Mendel’s segregation and independent assortment.
+Mendel’s 1866 paper sat largely unread; in 1900 de Vries, Correns, and von Tschermak brought segregation and independent assortment back into view.
 
 ## How it reaches people
 

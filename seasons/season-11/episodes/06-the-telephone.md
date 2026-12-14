@@ -3,32 +3,32 @@ title: The telephone
 number: 6
 date: 1870s onward
 field: Communications
-logline: Voice on wires turned conversation itself into a network service.
+logline: Voice on wires, plus the exchange, turned ordinary conversation into a network service.
 ---
 
 ## Where it sits
 
-Invention — spoken distance.
+Invention — spoken distance, then a switched utility.
 
 ## The problem before
 
-Telegraphs required operators and codes; ordinary talk stayed local.
+Telegrams needed operators and codes. Ordinary talk stayed in the room.
 
 ## The breakthrough
 
-1870s telephone demonstration and exchange systems that switched voice circuits.
+1870s voice instruments, with priority contested, and the exchange that followed: manual switchboards, then automatic switching, so any subscriber could reach any other.
 
 ## How it reaches people
 
-Through households and offices that hired a phone as infrastructure.
+Through households, offices, and long-distance lines that made a call a purchased utility.
 
 ## What the evidence supports
 
-Level 1: telephony scaled globally. Level 2: social and business patterns reorganised around calls.
+Level 1: telephony scaled from local exchanges to global networks. Level 2: business and private life reorganised around the expectation of a voice at distance.
 
 ## Common confusion
 
-Bell is the only inventor that matters. Priority was contested; the exchange made it a system.
+The invention is the handset, and one inventor owns it. The system is the switched network; the patent story is messier than a single name.
 
 ## Deepens
 

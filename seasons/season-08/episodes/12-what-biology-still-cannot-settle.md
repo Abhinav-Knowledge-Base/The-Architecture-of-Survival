@@ -3,32 +3,32 @@ title: What biology still cannot settle
 number: 12
 date: —
 field: Biology & genetics
-logline: Genes, ecosystems, and editing tools still leave consciousness, complex traits, and long-term biosphere forecasts unfinished.
+logline: Origins, complex traits, and ecological futures remain open — the honest edge of Season 8 before Earth science in Season 9.
 ---
 
 ## Where it sits
 
-Honesty episode — limits of biological explanation and control.
+Method closing of the biology field season.
 
 ## The problem before
 
-Success at molecules tempts people to treat every living question as already solved.
+A victory-lap history of the helix and the genome can hide unfinished origins, complex traits, and biosphere forecasts.
 
 ## The breakthrough
 
-There is no single breakthrough here — only a catalogue of open problems: genotype-to-phenotype gaps, ecological forecasting, and ethical limits on editing.
+There is no final breakthrough here. Name the opens: life’s origin, how genotypes become traits in an environment, and which ecosystems can be restored.
 
 ## How it reaches people
 
-Through research agendas and governance debates that refuse false certainty.
+Through research and caution — not through pretending Season 8 finished life.
 
 ## What the evidence supports
 
-Level 3–4: many popular claims about destiny, race, or total prediction exceed what genetics supports.
+Level 1: genetics and ecology explain large, tested parts of inheritance and populations. Level 1: early life, many complex traits, and long-term biosphere outcomes stay under-determined.
 
 ## Common confusion
 
-A sequenced genome or a CRISPR demo settles the hard questions. Tools expand questions as much as answers.
+Deep seasons mean the field is solved. They mean the field is worth years of attention.
 
 ## Deepens
 
@@ -36,4 +36,4 @@ Season 1 episodes 6 and 21–22.
 
 ## Baton
 
-Season 8 closes; Earth system and climate is Season 9.
+Season 8 ends. Open Season 9 — Earth System and Climate — or return to The Map.

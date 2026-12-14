@@ -3,32 +3,32 @@ title: Misuse and the replication problem
 number: 10
 date: late 20th c.
 field: Statistics & risk
-logline: P-hacking, publication bias, and failed replications showed how statistics can manufacture false certainty.
+logline: Selective reporting and failed replications showed how a correct mathematics can still counterfeit certainty.
 ---
 
 ## Where it sits
 
-Honesty — pathology of quantitative culture.
+Honesty — incentives that manufacture significant results.
 
 ## The problem before
 
-Incentives rewarded surprising positives over robust estimates.
+Journals and careers rewarded a surprising positive more reliably than a sturdy estimate or a negative.
 
 ## The breakthrough
 
-No happy breakthrough — metascience documenting replication failures and better practices.
+There is no happy breakthrough. Publication bias, selective analysis, and replication projects — notably in psychology from the 2010s — documented results that would not return. Ioannidis’s 2005 argument warned that such incentives can fill a literature with false positives. It is an argument under stated assumptions, not a census of every paper.
 
 ## How it reaches people
 
-Through preregistration, open data, and reformed review in some fields.
+Through preregistration, shared data, and review practices that treat a single p-value as a weak credential.
 
 ## What the evidence supports
 
-Level 1–2: replication crises are documented in multiple disciplines.
+Level 1: publication bias and failed replications are documented in several fields. Level 2: how widely results fail varies by field and by method.
 
 ## Common confusion
 
-Statistics is a scam. Misused tools are the scandal; the maths remains necessary.
+A replication failure means statistics never worked. It means some published results were weaker, more conditional, or less honest than they looked. The repair is stricter design, not the abandonment of counting.
 
 ## Deepens
 

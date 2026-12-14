@@ -3,32 +3,32 @@ title: Broadcast society
 number: 8
 date: 1920s–1950s
 field: Communications
-logline: One-to-many radio and television made simultaneous publics at national scale.
+logline: Scheduled radio, then television, gave nations a simultaneous audience.
 ---
 
 ## Where it sits
 
-Implementation — mass audience media.
+Implementation — one-to-many media at national scale.
 
 ## The problem before
 
-Print and telegraph still fragmented attention across time and place.
+Print and telegraph still reached people at different hours, through different editors.
 
 ## The breakthrough
 
-Commercial and public broadcasting schedules that reached living rooms together.
+1920s scheduled radio, public and commercial, then television that became a mass household medium after the war. One transmission, many receivers, a licensed schedule.
 
 ## How it reaches people
 
-Through news, entertainment, and propaganda that assumed a shared evening audience.
+Through shared news, entertainment, and wartime broadcasts that assumed an evening audience.
 
 ## What the evidence supports
 
-Level 1: broadcast penetration is historical fact. Level 2: politics and culture centralised around schedules.
+Level 1: broadcast adoption across industrial societies is documented. Level 2: politics and culture gained a national timetable.
 
 ## Common confusion
 
-Broadcasting democratised everything. It also concentrated editorial power.
+Broadcasting was an early Internet. It is one-to-many and institutionally gated; the audience does not route the signal.
 
 ## Deepens
 

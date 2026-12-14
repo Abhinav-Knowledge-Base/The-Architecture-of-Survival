@@ -3,32 +3,32 @@ title: Reactors and controlled chain reactions
 number: 4
 date: 1942 onward
 field: Nuclear science & energy
-logline: Chicago Pile-1 proved a controlled chain reaction — reactors became machines, not only bombs.
+logline: Chicago Pile-1 showed a chain reaction could be started, held, and stopped.
 ---
 
 ## Where it sits
 
-Invention — controlled fission.
+Invention — fission as a controlled machine, not only a burst.
 
 ## The problem before
 
-An explosive chain was imaginable; a steady, controllable one had to be engineered.
+A runaway chain was imaginable. A steady one required a moderator, a fuel arrangement, and a way to shut down.
 
 ## The breakthrough
 
-1942 CP-1; subsequent reactor designs that moderate and control neutron economy.
+2 December 1942: Fermi’s Chicago Pile-1, the first self-sustaining chain reaction. Control rods and the delayed fraction of neutrons made the reaction something operators could hold. Wartime piles then bred material; power plants came later.
 
 ## How it reaches people
 
-Through research reactors and later power stations that boil water with fission heat.
+Through research reactors first, and through the engineering habit of designing for shutdown as well as for heat.
 
 ## What the evidence supports
 
-Level 1: reactors operate. Level 2: they demonstrate fission as an energy source.
+Level 1: controlled reactors have operated since 1942. Level 2: they established fission as a manageable energy source.
 
 ## Common confusion
 
-Reactors and bombs are identical devices. Both use fission; design goals and constraints differ.
+A reactor is a bomb running slowly. The two share nuclear physics and diverge in purpose: a reactor is built to stay controllable and to shut down.
 
 ## Deepens
 

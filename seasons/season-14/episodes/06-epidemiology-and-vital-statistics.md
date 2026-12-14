@@ -3,36 +3,36 @@ title: Epidemiology and vital statistics
 number: 6
 date: 19th c.
 field: Statistics & risk
-logline: Counting deaths by place and cause made epidemics legible — Snow’s map as method, not myth alone.
+logline: Death registers and compared rates turned epidemics into patterns a city could act on.
 ---
 
 ## Where it sits
 
-Discovery — disease as population pattern.
+Implementation — counting as a public-health method.
 
 ## The problem before
 
-Contagion arguments lacked spatial and tabular proof.
+Physicians could narrate an outbreak. They could not reliably say which district, which water, which age, died faster.
 
 ## The breakthrough
 
-19th c. vital statistics and epidemiological detective work linking exposure to outcomes.
+Civil registration and William Farr’s mortality tables; the numerical method in clinical series; John Snow’s 1854 comparison of London water companies, a stronger result than the pump-handle story alone. Who died, where, and at what rate became evidence.
 
 ## How it reaches people
 
-Through public health offices that still watch case counts.
+Through registrar’s offices, sanitary reports, and maps that pointed at a supply rather than at a moral.
 
 ## What the evidence supports
 
-Level 1–2: epidemiological methods reduced uncertainty about sources of outbreaks.
+Level 1: vital statistics and Snow’s comparative evidence are documented. Level 2: sanitary reform used those counts. Germ theory’s laboratory proof is a separate episode.
 
 ## Common confusion
 
-Snow invented epidemiology with one pump. He worked inside a wider counting culture.
+Snow proved germs with one map and a removed pump handle. He compared death rates. The microbes are Season 2’s subject.
 
 ## Deepens
 
-Season 1 episodes 27 and 7; Season 2.
+Season 1 episodes 27 and 7; Season 2 for epidemiology in practice.
 
 ## Baton
 

@@ -12,11 +12,11 @@ Invention — time as a precision quantity.
 
 ## The problem before
 
-Longitude, physics experiments, and rail schedules needed seconds that did not drift.
+Longitude at sea, laboratory experiments, and railway timetables needed time that stayed comparable from place to place.
 
 ## The breakthrough
 
-Huygens’s pendulum; marine chronometers; 20th c. quartz and atomic clocks that redefine the second.
+Huygens’s pendulum clock (1656); Harrison’s marine chronometers; twentieth-century quartz and the caesium clocks that redefined the SI second in 1967.
 
 ## How it reaches people
 

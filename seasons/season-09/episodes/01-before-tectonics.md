@@ -16,7 +16,7 @@ Matching coastlines and fossil distributions looked suspicious without a mechani
 
 ## The breakthrough
 
-This episode is the foil. Stratigraphy and deep time advanced while lateral motion stayed heresy.
+This episode is the foil. The breakthrough is plate tectonics — understood against stratigraphy, deep time, and a geology of fixed continents.
 
 ## How it reaches people
 

@@ -3,32 +3,32 @@ title: The telegraph
 number: 5
 date: 1830s–1860s
 field: Communications
-logline: Electric telegraphy made long-distance text nearly real-time and rewired markets and empires.
+logline: Electric telegraphy turned long-distance text into a matter of minutes and rewired news and markets.
 ---
 
 ## Where it sits
 
-Invention — electrical messaging.
+Invention — electrical messaging at continental, then oceanic, scale.
 
 ## The problem before
 
-Optical lines failed at night and in fog; distance still meant delay.
+Optical lines failed in fog and darkness; ocean distance still meant weeks.
 
 ## The breakthrough
 
-1830s–1860s: practical electric telegraphs and undersea cables that linked continents.
+Cooke and Wheatstone, Morse, and others in the 1830s–40s; a durable transatlantic cable in 1866. Coded text crossed countries, then oceans, in minutes.
 
 ## How it reaches people
 
-Through news agencies, rail dispatch, and finance that priced information by the minute.
+Through news agencies, railway dispatch, diplomacy, and prices that moved with the wire.
 
 ## What the evidence supports
 
-Level 1: telegraph networks spanned oceans. Level 2: time zones and business cycles adapted.
+Level 1: telegraph networks spanned continents and oceans. Level 2: news and commerce reset to the speed of the signal.
 
 ## Common confusion
 
-Morse alone invented telegraphy. Multiple inventors; Morse code was one successful protocol.
+Morse invented the only telegraph. Several electrical systems worked; the social fact was distant text on demand.
 
 ## Deepens
 

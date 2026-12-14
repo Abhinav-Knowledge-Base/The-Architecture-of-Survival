@@ -3,32 +3,32 @@ title: Statistics of populations
 number: 5
 date: 19th c.
 field: Statistics & risk
-logline: Social statistics counted people — births, deaths, crime, and averages as public facts.
+logline: Censuses, Quetelet’s average, and the study of variation made whole populations objects of measurement.
 ---
 
 ## Where it sits
 
-Discovery — populations as data.
+Invention — counting people, and then counting how they vary.
 
 ## The problem before
 
-States governed without systematic counts of their people.
+States guessed their strength. A single “typical” case stood in for a distribution nobody had measured.
 
 ## The breakthrough
 
-19th c. statistical bureaus, vital registration, and the idea of social regularities.
+Regular censuses and statistical offices; Quetelet’s average man; Galton and Pearson on regression, correlation, and variation. Some founders tied those tools to eugenics. The mathematics of variation outlived that programme and does not endorse it.
 
 ## How it reaches people
 
-Through censuses and tables that politicians and reformers cited.
+Through official numbers that governments, insurers, and reformers treated as facts about a society.
 
 ## What the evidence supports
 
-Level 1: official statistics became normal. Level 2: categories and bias always shaped them.
+Level 1: nineteenth-century states built statistical systems, and regression and correlation entered science. Level 2: social policy began to argue from distributions. Level 1: eugenic uses of the same tools did real harm.
 
 ## Common confusion
 
-Statistics are neutral mirrors. They embody definitions and power.
+The average is a typical person you might meet. It is a summary. The distribution is the population.
 
 ## Deepens
 

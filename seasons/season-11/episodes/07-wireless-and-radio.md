@@ -3,32 +3,32 @@ title: Wireless and radio
 number: 7
 date: 1890s–1920s
 field: Communications
-logline: Radio freed messages from cables and made the electromagnetic spectrum a commons of signals.
+logline: Wireless telegraphy, then voice radio, carried signals where no cable could be laid.
 ---
 
 ## Where it sits
 
-Invention — wireless messaging and broadcasting’s seed.
+Invention — messages off the wire, still mostly point to point.
 
 ## The problem before
 
-Cables could not reach ships or cheaply cover every town.
+Cables could not follow a ship, and they could not cheaply reach every coast and town.
 
 ## The breakthrough
 
-1890s–1920s: wireless telegraphy to voice radio, with regulation of spectrum.
+Hertz showed the waves; Marconi and others turned them into wireless telegraphy around the turn of the century. Voice followed, once continuous waves and amplifying valves existed. Distress calls and military links came before entertainment.
 
 ## How it reaches people
 
-Through maritime safety, military links, and early broadcast stations.
+Through ships, armies, and the first broadcast experiments that used a channel built for point-to-point work.
 
 ## What the evidence supports
 
-Level 1: radio works without wires. Level 2: spectrum became a governed resource.
+Level 1: radio communication without a wire is established history. Level 2: the spectrum became a regulated resource.
 
 ## Common confusion
 
-Radio was only entertainment. It began as point-to-point survival and military tech.
+Radio began as living-room entertainment. It began as wireless telegraphy for ships and states.
 
 ## Deepens
 

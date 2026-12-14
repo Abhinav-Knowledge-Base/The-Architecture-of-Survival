@@ -3,32 +3,32 @@ title: Building before modern concrete
 number: 1
 date: pre-19th c.
 field: Civil infrastructure
-logline: Stone, timber, brick, and Roman concrete traditions raised cities before Portland cement.
+logline: Stone, brick, timber, and Roman concrete raised cities long before Portland cement and steel.
 ---
 
 ## Where it sits
 
-Invention baseline — preindustrial structural materials.
+Baseline for the infrastructure season — structure before the industrial materials system.
 
 ## The problem before
 
-Dense settlement needed walls, roofs, and roads without modern steel frames.
+Dense settlement needed walls, spans, and roads that crafts could actually raise and repair.
 
 ## The breakthrough
 
-This episode is the foil. Craft materials scaled empires; industrial concrete came later.
+This episode is the foil. Masonry in compression, timber, lime, and Roman pozzolanic concrete — the Pantheon’s dome among the evidence — already carried empires. Reinforced Portland concrete is the sequel.
 
 ## How it reaches people
 
-Through monuments and cities that still stand in stone and brick.
+Through streets, vaults, and harbours that still stand, and through the limits of span and speed those materials accepted.
 
 ## What the evidence supports
 
-Level 1: historical structures document premodern materials science-as-craft.
+Level 1: premodern masonry and Roman concrete are archaeologically and structurally documented. Level 2: empire-scale settlement did not wait for the nineteenth century.
 
 ## Common confusion
 
-Romans had modern reinforced concrete. They had remarkable binders — not the steel-reinforced system.
+Concrete was invented in the nineteenth century. Roman concrete was real. It was not the steel-reinforced Portland system.
 
 ## Deepens
 

@@ -3,7 +3,7 @@ title: DNA as material
 number: 4
 date: 1944–1953
 field: Biology & genetics
-logline: Avery’s transforming principle and Watson–Crick’s double helix made DNA the hereditary substance.
+logline: A transforming principle identified DNA as hereditary material; the double helix showed how that material could copy.
 ---
 
 ## Where it sits
@@ -16,7 +16,7 @@ Protein seemed the sophisticated candidate; nucleic acids looked too simple to c
 
 ## The breakthrough
 
-1944: Avery–MacLeod–McCarty. 1952: Hershey–Chase. 1953: Watson–Crick structure with base pairing as a copying clue.
+1944: Avery, MacLeod, and McCarty. 1952: Hershey–Chase. 1953: the Watson–Crick double helix, using Chargaff’s base ratios and Franklin’s and Wilkins’s diffraction evidence, with pairing as a copying rule.
 
 ## How it reaches people
 
@@ -24,7 +24,7 @@ Through molecular biology labs that shifted from organismal genetics to DNA chem
 
 ## What the evidence supports
 
-Level 1: transformation and phage experiments; structural model. Level 2: DNA displaced protein as the hereditary molecule.
+Level 1: in cells, DNA is the genetic material, and the double helix is its structure. Some viruses use RNA instead.
 
 ## Common confusion
 

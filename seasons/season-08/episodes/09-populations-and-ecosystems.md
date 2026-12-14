@@ -16,7 +16,7 @@ Natural history listed species; it struggled to quantify interactions and carryi
 
 ## The breakthrough
 
-Late 19th–20th c.: population ecology, food webs, and ecosystem concepts that treat energy and nutrients as budgets.
+Population equations, food webs, and ecosystems as energy and nutrient budgets; the modern synthesis placed Mendelian genes inside evolving populations.
 
 ## How it reaches people
 

@@ -16,7 +16,7 @@ Knowing DNA did not automatically deliver safer drugs or higher yields.
 
 ## The breakthrough
 
-1980s onward: recombinant therapeutics, diagnostics, and genetically modified crops with trait packages.
+From the 1980s: recombinant therapeutics such as insulin, genetic tests, and transgenic crops carrying specified traits.
 
 ## How it reaches people
 

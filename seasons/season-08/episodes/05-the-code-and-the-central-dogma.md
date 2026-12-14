@@ -3,7 +3,7 @@ title: The code and the central dogma
 number: 5
 date: 1950s–1960s
 field: Biology & genetics
-logline: Cracking the genetic code showed how nucleotide triplets specify proteins — and set hard limits on information flow.
+logline: Triplet codons mapped bases to amino acids, and the central dogma stated how sequence information moves.
 ---
 
 ## Where it sits
@@ -28,7 +28,7 @@ Level 1: codon tables and in vitro translation. Level 2: molecular genetics beca
 
 ## Common confusion
 
-The central dogma forbids all reverse information. It forbids protein → DNA as a general rule — with later caveats like reverse transcription.
+The central dogma forbids reverse transcription. It forbids proteins from rewriting nucleic acids; reverse transcriptase still copies RNA into DNA.
 
 ## Deepens
 

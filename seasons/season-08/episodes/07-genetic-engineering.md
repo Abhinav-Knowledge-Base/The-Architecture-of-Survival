@@ -16,7 +16,7 @@ Natural mutation and breeding were slow; directed change at the DNA level was un
 
 ## The breakthrough
 
-1970s recombinant DNA; later PCR, gene targeting, and CRISPR–Cas editing that made precise cuts practical.
+1970s recombinant DNA (Cohen and Boyer, after restriction enzymes); later PCR and CRISPR–Cas editing that made targeted changes practical.
 
 ## How it reaches people
 
