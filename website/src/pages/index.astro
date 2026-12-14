@@ -29,26 +29,58 @@ const deepFields = seasons.filter((season) => season.slug !== 'season-01').lengt
   title="The Architecture of Survival"
   description="Discoveries and inventions across scientific fields — first as a map, then as deep seasons dedicated to each domain."
 >
-  <p class="kicker">Documentary</p>
-  <h1>The Architecture of Survival</h1>
-  <p class="dek">Discoveries and inventions that remade what humans can know, build, heal, feed, and compute — surveyed by field, then told in depth one domain at a time.</p>
-  <p class="actions">
-    {first && <a class="button" href={withBase(`/episodes/season-01/${first.slug}`)}>Start with the method</a>}
-    <a class="button quiet" href={withBase('/seasons/season-01')}>Open The Map</a>
-  </p>
-  <dl class="facts">
-    <div><dt>Seasons</dt><dd>{seasons.length}</dd></div>
-    <div><dt>Map dossiers</dt><dd>{map?.episodes.length ?? 0}</dd></div>
-    <div><dt>Episodes written</dt><dd>{written}</dd></div>
-    <div><dt>Deep fields</dt><dd>{deepFields}</dd></div>
-  </dl>
+  <section class="hero" aria-label="Series introduction">
+    <div class="hero-media" aria-hidden="true">
+      <img
+        class="hero-image"
+        src={withBase('/images/hero-instruments.jpg')}
+        alt=""
+        width="1920"
+        height="1365"
+        fetchpriority="high"
+      />
+    </div>
+    <div class="hero-copy">
+      <h1 class="hero-brand">The Architecture of Survival</h1>
+      <p class="dek">Discoveries and inventions that remade what humans can know, build, heal, feed, and compute — surveyed by field, then told in depth.</p>
+      <p class="actions">
+        {first && <a class="button" href={withBase(`/episodes/season-01/${first.slug}`)}>Start with the method</a>}
+        <a class="button quiet" href={withBase('/seasons/season-01')}>Open The Map</a>
+      </p>
+    </div>
+  </section>
 
-  <section id="fields">
+  <section id="path" class="section-block">
+    <h2>How to watch</h2>
+    <p class="note">Season 1 is the map across every field. Later seasons pick one field and go long.</p>
+    <ol class="path-steps">
+      <li>
+        <a href={withBase('/seasons/season-01')}>
+          <span>1 · The Map</span>
+          <small>Cross-field survey of breakthroughs</small>
+        </a>
+      </li>
+      <li>
+        <a href={withBase('/seasons/season-02')}>
+          <span>2 · Pick a deep season</span>
+          <small>Medicine, cosmos, food, machines, computing, chemistry, and more</small>
+        </a>
+      </li>
+      <li>
+        <a href={withBase('/guide')}>
+          <span>3 · Read with the method</span>
+          <small>Discovery, invention, implementation — and the evidence ladder</small>
+        </a>
+      </li>
+    </ol>
+  </section>
+
+  <section id="fields" class="section-block">
     <h2>Fields on the Map</h2>
-    <p class="note">Season 1 covers the basics of each. Later seasons go long inside one field.</p>
-    <ul class="part-grid">
-      {fields.map((field) => (
-        <li>
+    <p class="note">Each field has a doorway on The Map and a dedicated deep season.</p>
+    <ul class="part-grid field-grid">
+      {fields.map((field, i) => (
+        <li style={`--i: ${i}`}>
           <a href={withBase(`/seasons/${field.season}`)}>
             <span>{field.name}</span>
             <small>Deep season</small>
@@ -58,8 +90,9 @@ const deepFields = seasons.filter((season) => season.slug !== 'season-01').lengt
     </ul>
   </section>
 
-  <section id="seasons">
+  <section id="seasons" class="section-block">
     <h2>Watch in this order</h2>
+    <p class="note">Fourteen seasons. The Map first; then one volume per field.</p>
     <ol class="catalog">
       {seasons.map((season) => (
         <li>
@@ -70,5 +103,15 @@ const deepFields = seasons.filter((season) => season.slug !== 'season-01').lengt
         </li>
       ))}
     </ol>
+  </section>
+
+  <section id="glance" class="section-block glance">
+    <h2>Series at a glance</h2>
+    <dl class="facts">
+      <div><dt>Seasons</dt><dd>{seasons.length}</dd></div>
+      <div><dt>Map dossiers</dt><dd>{map?.episodes.length ?? 0}</dd></div>
+      <div><dt>Episodes written</dt><dd>{written}</dd></div>
+      <div><dt>Deep fields</dt><dd>{deepFields}</dd></div>
+    </dl>
   </section>
 </Layout>
