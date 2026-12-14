@@ -202,16 +202,19 @@ const featured = (map?.episodes ?? []).filter((ep) => featuredSlugs.includes(ep.
       </div>
       <a class="section-link" href={withBase('/timeline')}>Timeline →</a>
     </div>
-    <div class="feature-grid">
+    <div class="episode-grid">
       {featured.map((ep) => (
-        <a class="feature-card" href={withBase(`/episodes/season-01/${ep.slug}`)}>
-          <div class="feature-meta">
+        <a class="episode-card" href={withBase(`/episodes/season-01/${ep.slug}`)}>
+          <div class="episode-card-top">
             <span class="meta-pill">Map · {ep.number}</span>
-            <span class="feature-date">{ep.date}</span>
+            <span class="read-time">{ep.date}</span>
           </div>
-          <h3>{ep.title}</h3>
-          <p>{ep.logline}</p>
-          <span class="feature-cta">Read dossier →</span>
+          <h3 class="episode-card-title">{ep.title}</h3>
+          <p class="episode-card-logline">{ep.logline}</p>
+          <div class="episode-card-foot">
+            <span class="episode-card-meta">✦ Featured</span>
+            <span class="episode-card-cta">Read Chapter →</span>
+          </div>
         </a>
       ))}
     </div>

@@ -10,27 +10,58 @@ export function getStaticPaths() {
 const { slug } = Astro.params;
 const series = getSeriesSeason(slug as string);
 if (!series) throw new Error(`Unknown season: ${slug}`);
+
+function minutes(body: string): number {
+  const words = body.trim().split(/\s+/).filter(Boolean).length;
+  return Math.max(3, Math.round(words / 200));
+}
 ---
 
 <Layout title={`${series.title} — The Architecture of Survival`} description={series.dek}>
-  <p class="kicker">Season {series.order}</p>
-  <h1>{series.title}</h1>
-  <p class="dek">{series.dek}</p>
+  <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+    <a href={withBase('/')}>Home</a>
+    <span>/</span>
+    <a href={withBase('/seasons/season-01')}>Seasons</a>
+    <span>/</span>
+    <span class="current">{series.title}</span>
+  </nav>
+
+  <section class="page-banner season-hero-banner">
+    <div class="season-hero-top">
+      <span class="meta-pill accent">Season {series.order}</span>
+      <span class="muted-count">{series.episodes.length} {series.episodes.length === 1 ? 'episode' : 'episodes'}</span>
+    </div>
+    <h1 class="page-title">{series.title}</h1>
+    <p class="page-tagline">{series.dek}</p>
+  </section>
+
   {series.episodes.length === 0 ? (
-    <p class="note">
-      Episode map is planned in this season’s README. Deep prose is not written yet. Start with{' '}
+    <p class="note empty-note">
+      Episode map is planned. Deep prose is not written yet. Start with
       <a href={withBase('/seasons/season-01')}>The Map</a>, then return when this field volume is filled in.
     </p>
   ) : (
-    <ol class="catalog">
-      {series.episodes.map((episode) => (
-        <li>
-          <a href={withBase(`/episodes/${series.slug}/${episode.slug}`)}>
-            <span>{episode.field ? `${episode.field} · ` : ''}{episode.date !== '—' ? `${episode.date} · ` : ''}{episode.title}</span>
-            <small>{episode.logline}</small>
+    <section class="page-section">
+      <div class="section-header-row">
+        <h2 class="section-heading">All dossiers in Season {series.order}</h2>
+        <span class="muted-count">Field depth</span>
+      </div>
+      <div class="episode-grid">
+        {series.episodes.map((episode) => (
+          <a class="episode-card" href={withBase(`/episodes/${series.slug}/${episode.slug}`)}>
+            <div class="episode-card-top">
+              <span class="meta-pill">Episode {episode.number}</span>
+              <span class="read-time">{minutes(episode.body)} min read</span>
+            </div>
+            <h3 class="episode-card-title">{episode.title}</h3>
+            <p class="episode-card-logline">{episode.logline}</p>
+            <div class="episode-card-foot">
+              <span class="episode-card-meta">✦ {episode.date !== '—' ? episode.date : episode.field}</span>
+              <span class="episode-card-cta">Read Chapter →</span>
+            </div>
           </a>
-        </li>
-      ))}
-    </ol>
+        ))}
+      </div>
+    </section>
   )}
 </Layout>
