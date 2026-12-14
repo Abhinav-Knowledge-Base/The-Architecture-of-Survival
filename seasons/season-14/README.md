@@ -35,4 +35,4 @@ Deepens Season 1 Map episode 27.
 | 10 | Misuse and the replication problem | late 20th c. | 27 |
 | 11 | What statistics still cannot settle | — | 27 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

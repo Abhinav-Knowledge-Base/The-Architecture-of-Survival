@@ -34,4 +34,4 @@ Deepens Season 1 Map episode 22 (and Season 3 for satellites).
 |---|---|---|---|
 | 10 | What Earth science still cannot promise | — | 22 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

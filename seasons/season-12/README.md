@@ -28,4 +28,4 @@ Deepens Season 1 Map episode 25.
 | 8 | Waste, safety, and accidents | late 20th c. | 25 |
 | 9 | What nuclear still cannot settle | — | 25 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

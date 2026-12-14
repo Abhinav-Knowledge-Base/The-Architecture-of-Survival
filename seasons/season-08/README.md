@@ -41,4 +41,4 @@ Deepens Season 1 Map episodes 6 and 21.
 |---|---|---|---|
 | 12 | What biology still cannot settle | — | 6, 21–22 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

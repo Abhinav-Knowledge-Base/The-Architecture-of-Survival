@@ -20,7 +20,7 @@ The series rule: one survey, then dedicated volumes — Medicine, Astrophysics, 
 
 ## How it reaches people
 
-Through Seasons 2–14 episode lists and deep prose (some field seasons still planned).
+Through Seasons 2–14 episode lists and deep field volumes.
 
 ## What the evidence supports
 

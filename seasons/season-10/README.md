@@ -29,4 +29,4 @@ Deepens Season 1 Map episode 23.
 | 9 | Sensors in industry and medicine | 20th c. | 23 |
 | 10 | What measurement still cannot settle | — | 23 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

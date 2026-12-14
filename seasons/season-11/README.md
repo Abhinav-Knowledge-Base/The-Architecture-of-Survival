@@ -37,4 +37,4 @@ Deepens Season 1 Map episode 24 (and Season 6 for the Internet sequel).
 | 12 | Handoff to the Internet | 1960s onward | 24, 20 |
 | 13 | What communications still cannot promise | — | 24 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

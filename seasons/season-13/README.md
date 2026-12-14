@@ -29,4 +29,4 @@ Deepens Season 1 Map episode 26 (and Season 5 for ships and containers).
 | 9 | Infrastructure and inequality | 20th c. | 26 |
 | 10 | What infrastructure still cannot promise | — | 26 |
 
-Episodes planned — deep prose not yet written.
+Episodes live in [episodes/](episodes/).

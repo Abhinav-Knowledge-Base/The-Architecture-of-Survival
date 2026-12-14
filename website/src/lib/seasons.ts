@@ -58,37 +58,37 @@ const SEASON_META: Record<string, { title: string; order: number; dek: string }>
   'season-08': {
     title: 'Biology and Genetics',
     order: 8,
-    dek: 'Inheritance, molecular biology, genomics, and biotechnology — map planned.',
+    dek: 'Inheritance, molecular biology, genomics, and biotechnology.',
   },
   'season-09': {
     title: 'Earth System and Climate',
     order: 9,
-    dek: 'Tectonics, climate physics, and Earth observation — map planned.',
+    dek: 'Tectonics, climate physics, and Earth observation.',
   },
   'season-10': {
     title: 'Measurement and Instruments',
     order: 10,
-    dek: 'Clocks, standards, optics, and metrology — map planned.',
+    dek: 'Clocks, standards, optics, and metrology.',
   },
   'season-11': {
     title: 'Communications',
     order: 11,
-    dek: 'Telegraph, radio, telephony, and information theory — map planned.',
+    dek: 'Telegraph, radio, telephony, and information theory.',
   },
   'season-12': {
     title: 'Nuclear Science and Energy',
     order: 12,
-    dek: 'Radioactivity, fission, reactors, and isotopes — map planned.',
+    dek: 'Radioactivity, fission, reactors, and isotopes.',
   },
   'season-13': {
     title: 'Civil Infrastructure',
     order: 13,
-    dek: 'Concrete, steel, water works, and ports — map planned.',
+    dek: 'Concrete, steel, water works, and ports.',
   },
   'season-14': {
     title: 'Statistics and Risk',
     order: 14,
-    dek: 'Probability, trials, epidemiology maths, and evidence — map planned.',
+    dek: 'Probability, trials, epidemiology maths, and evidence.',
   },
 };
 

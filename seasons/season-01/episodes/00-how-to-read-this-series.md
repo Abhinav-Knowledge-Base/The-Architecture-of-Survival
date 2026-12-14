@@ -16,7 +16,7 @@ Popular lists collapse medicine, fertiliser, engines, and computers into one lea
 
 ## The breakthrough
 
-Read each dossier as discovery, invention, or implementation. Season 1 surveys every field. Seasons 2–14 dedicate a whole volume to one field (some still planned).
+Read each dossier as discovery, invention, or implementation. Season 1 surveys every field. Seasons 2–14 dedicate a whole volume to one field.
 
 ## How it reaches people
 
