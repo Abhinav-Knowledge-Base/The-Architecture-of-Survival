@@ -3,3 +3,6 @@ website/dist
 website/.astro
 .DS_Store
 Thumbs.db
+
+.cursor/
+
