@@ -5,24 +5,52 @@ import { withBase } from '../lib/base';
 
 const seasons = getSeriesSeasons();
 const map = seasons.find((season) => season.slug === 'season-01');
+const deep = seasons.filter((season) => season.slug !== 'season-01');
 const first = map?.episodes[0];
 const written = seasons.reduce((n, season) => n + season.episodes.length, 0);
-const fields = [
-  { name: 'Medicine', season: 'season-02' },
-  { name: 'Astrophysics', season: 'season-03' },
-  { name: 'Food & agriculture', season: 'season-04' },
-  { name: 'Machines & energy', season: 'season-05' },
-  { name: 'Computing', season: 'season-06' },
-  { name: 'Chemistry & materials', season: 'season-07' },
-  { name: 'Biology & genetics', season: 'season-08' },
-  { name: 'Earth & climate', season: 'season-09' },
-  { name: 'Measurement', season: 'season-10' },
-  { name: 'Communications', season: 'season-11' },
-  { name: 'Nuclear', season: 'season-12' },
-  { name: 'Infrastructure', season: 'season-13' },
-  { name: 'Statistics & risk', season: 'season-14' },
+
+const fieldAccents: Record<string, string> = {
+  'season-02': '#2f6b4f',
+  'season-03': '#1e4d7b',
+  'season-04': '#8a6a2f',
+  'season-05': '#b85c2e',
+  'season-06': '#3d5a80',
+  'season-07': '#6b4c3b',
+  'season-08': '#3f6b5a',
+  'season-09': '#4a6b7c',
+  'season-10': '#7a5c3a',
+  'season-11': '#5a4a6b',
+  'season-12': '#6b3a3a',
+  'season-13': '#4a5a4a',
+  'season-14': '#3a4a6b',
+};
+
+const milestones = [
+  { label: 'Moving Earth', href: '/episodes/season-01/copernicus-and-the-moving-earth' },
+  { label: 'Germ theory', href: '/episodes/season-01/germ-theory' },
+  { label: 'Vaccination', href: '/episodes/season-01/vaccination' },
+  { label: 'Periodic table', href: '/episodes/season-01/periodic-table' },
+  { label: 'Evolution & DNA', href: '/episodes/season-01/evolution-and-dna' },
+  { label: 'Haber–Bosch', href: '/episodes/season-01/haber-bosch' },
+  { label: 'Steam engine', href: '/episodes/season-01/steam-engine' },
+  { label: 'Electricity & grid', href: '/episodes/season-01/electricity-and-the-grid' },
+  { label: 'Transistor', href: '/episodes/season-01/transistor-and-semiconductor' },
+  { label: 'Networks', href: '/episodes/season-01/networks-and-internet' },
+  { label: 'Climate system', href: '/episodes/season-01/earth-system-and-climate' },
+  { label: 'Statistics & risk', href: '/episodes/season-01/statistics-and-risk' },
 ];
-const deepFields = seasons.filter((season) => season.slug !== 'season-01').length;
+
+const featuredSlugs = [
+  'germ-theory',
+  'vaccination',
+  'haber-bosch',
+  'steam-engine',
+  'transistor-and-semiconductor',
+  'evolution-and-dna',
+  'periodic-table',
+  'einstein-relativity',
+];
+const featured = (map?.episodes ?? []).filter((ep) => featuredSlugs.includes(ep.slug));
 ---
 
 <Layout
@@ -41,77 +69,151 @@ const deepFields = seasons.filter((season) => season.slug !== 'season-01').lengt
       />
     </div>
     <div class="hero-copy">
+      <p class="hero-badge"><span class="pulse-dot"></span> Field map, then deep seasons</p>
       <h1 class="hero-brand">The Architecture of Survival</h1>
-      <p class="dek">Discoveries and inventions that remade what humans can know, build, heal, feed, and compute — surveyed by field, then told in depth.</p>
+      <p class="dek">
+        Most lists pile vaccines, fertiliser, and chips into one ranking.
+        <strong>This series organises by field.</strong> First a survey map across science and invention — then dedicated volumes that go long.
+      </p>
       <p class="actions">
-        {first && <a class="button" href={withBase(`/episodes/season-01/${first.slug}`)}>Start with the method</a>}
+        {first && (
+          <a class="button" href={withBase(`/episodes/season-01/${first.slug}`)}>
+            Start with the method
+          </a>
+        )}
         <a class="button quiet" href={withBase('/seasons/season-01')}>Open The Map</a>
+        <a class="button quiet" href="#seasons">Browse seasons</a>
       </p>
     </div>
   </section>
 
-  <section id="path" class="section-block">
-    <h2>How to watch</h2>
-    <p class="note">Season 1 is the map across every field. Later seasons pick one field and go long.</p>
-    <ol class="path-steps">
-      <li>
-        <a href={withBase('/seasons/season-01')}>
-          <span>1 · The Map</span>
-          <small>Cross-field survey of breakthroughs</small>
-        </a>
-      </li>
-      <li>
-        <a href={withBase('/seasons/season-02')}>
-          <span>2 · Pick a deep season</span>
-          <small>Medicine, cosmos, food, machines, computing, chemistry, and more</small>
-        </a>
-      </li>
-      <li>
-        <a href={withBase('/guide')}>
-          <span>3 · Read with the method</span>
-          <small>Discovery, invention, implementation — and the evidence ladder</small>
-        </a>
-      </li>
-    </ol>
-  </section>
+  <div class="stat-ticker" aria-label="Series at a glance">
+    <div class="stat-item">
+      <div class="stat-value">{seasons.length}</div>
+      <div class="stat-label">Seasons</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{map?.episodes.length ?? 0}</div>
+      <div class="stat-label">Map dossiers</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{written}</div>
+      <div class="stat-label">Episodes written</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-value">{deep.length}</div>
+      <div class="stat-label">Deep fields</div>
+    </div>
+  </div>
 
-  <section id="fields" class="section-block">
-    <h2>Fields on the Map</h2>
-    <p class="note">Each field has a doorway on The Map and a dedicated deep season.</p>
-    <ul class="part-grid field-grid">
-      {fields.map((field, i) => (
-        <li style={`--i: ${i}`}>
-          <a href={withBase(`/seasons/${field.season}`)}>
-            <span>{field.name}</span>
-            <small>Deep season</small>
-          </a>
-        </li>
+  <section class="home-section" id="milestones">
+    <div class="section-header-row">
+      <div>
+        <h2 class="section-heading">Doorways on The Map</h2>
+        <p class="section-dek">Jump to a pivotal discovery or invention from the survey season.</p>
+      </div>
+      <a class="section-link" href={withBase('/seasons/season-01')}>Full Map →</a>
+    </div>
+    <div class="milestone-rail" role="list">
+      {milestones.map((m) => (
+        <a class="milestone-pill" role="listitem" href={withBase(m.href)}>{m.label}</a>
       ))}
-    </ul>
+    </div>
   </section>
 
-  <section id="seasons" class="section-block">
-    <h2>Watch in this order</h2>
-    <p class="note">Fourteen seasons. The Map first; then one volume per field.</p>
-    <ol class="catalog">
-      {seasons.map((season) => (
-        <li>
-          <a href={withBase(`/seasons/${season.slug}`)}>
-            <span>Season {season.order}: {season.title}</span>
-            <small>{season.dek} {season.episodes.length} episodes written.</small>
-          </a>
-        </li>
+  <section class="home-section" id="seasons">
+    <div class="section-center">
+      <h2 class="section-heading">Seasons by field</h2>
+      <p class="section-dek">
+        Season 1 is the mental map. Everything after is one scientific domain, written deep — medicine, cosmos, food, machines, computing, chemistry, and the newer field volumes.
+      </p>
+    </div>
+
+    <a class="map-banner" href={withBase('/seasons/season-01')}>
+      <div>
+        <span class="meta-pill">Season 1</span>
+        <h3>The Map</h3>
+        <p>{map?.dek} {map?.episodes.length ?? 0} dossiers written.</p>
+      </div>
+      <span class="map-banner-cta">Enter the survey →</span>
+    </a>
+
+    <div class="season-grid">
+      {deep.map((season) => (
+        <a
+          class="season-card"
+          href={withBase(`/seasons/${season.slug}`)}
+          style={`--season-accent: ${fieldAccents[season.slug] ?? '#b85c2e'}`}
+        >
+          <div class="season-card-header">
+            <span class="season-number">Season {season.order}</span>
+            <span class="season-count">{season.episodes.length || 'Map'} {season.episodes.length ? 'eps' : 'planned'}</span>
+          </div>
+          <h3 class="season-card-title">{season.title}</h3>
+          <p class="season-card-dek">{season.dek}</p>
+          <span class="season-card-cta">Open season →</span>
+        </a>
       ))}
-    </ol>
+    </div>
   </section>
 
-  <section id="glance" class="section-block glance">
-    <h2>Series at a glance</h2>
-    <dl class="facts">
-      <div><dt>Seasons</dt><dd>{seasons.length}</dd></div>
-      <div><dt>Map dossiers</dt><dd>{map?.episodes.length ?? 0}</dd></div>
-      <div><dt>Episodes written</dt><dd>{written}</dd></div>
-      <div><dt>Deep fields</dt><dd>{deepFields}</dd></div>
-    </dl>
+  <section class="home-section" id="method">
+    <div class="method-panel">
+      <div class="section-center">
+        <span class="meta-pill">Method</span>
+        <h2 class="section-heading">Evidence ladder</h2>
+        <p class="section-dek">
+          Every dossier grades what the evidence supports — so the series can stay honest about discovery, invention, and what still cannot be promised.
+        </p>
+      </div>
+      <div class="ladder-grid">
+        <article class="ladder-card ladder-1">
+          <p class="ladder-level">Level 1</p>
+          <h3>Established</h3>
+          <p>Well-attested historical or scientific consensus with clear demonstration.</p>
+        </article>
+        <article class="ladder-card ladder-2">
+          <p class="ladder-level">Level 2</p>
+          <h3>Strong inference</h3>
+          <p>Best current reading of converging records — yields, mortality, adoption curves.</p>
+        </article>
+        <article class="ladder-card ladder-3">
+          <p class="ladder-level">Level 3</p>
+          <h3>Active debate</h3>
+          <p>Competing accounts still under argument among historians or scientists.</p>
+        </article>
+        <article class="ladder-card ladder-4">
+          <p class="ladder-level">Level 4</p>
+          <h3>Speculation</h3>
+          <p>Plausible but unproven — refused as the spine of any episode.</p>
+        </article>
+      </div>
+      <p class="method-foot">
+        <a href={withBase('/guide')}>How to read this series →</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="home-section" id="featured">
+    <div class="section-header-row">
+      <div>
+        <h2 class="section-heading">Featured Map dossiers</h2>
+        <p class="section-dek">Threshold breakthroughs that open the deep seasons.</p>
+      </div>
+      <a class="section-link" href={withBase('/timeline')}>Timeline →</a>
+    </div>
+    <div class="feature-grid">
+      {featured.map((ep) => (
+        <a class="feature-card" href={withBase(`/episodes/season-01/${ep.slug}`)}>
+          <div class="feature-meta">
+            <span class="meta-pill">Map · {ep.number}</span>
+            <span class="feature-date">{ep.date}</span>
+          </div>
+          <h3>{ep.title}</h3>
+          <p>{ep.logline}</p>
+          <span class="feature-cta">Read dossier →</span>
+        </a>
+      ))}
+    </div>
   </section>
 </Layout>
