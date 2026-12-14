@@ -1,5 +1,6 @@
 ---
 import { withBase } from '../lib/base';
+import { getSeriesSeasons } from '../lib/seasons';
 
 interface Props {
   activeNav?: string;
@@ -7,14 +8,20 @@ interface Props {
 
 const { activeNav = '' } = Astro.props;
 
-const navItems = [
-  { href: '/seasons/season-01', label: 'Season 1', key: 'season-01' },
-  { href: '/seasons/season-02', label: 'Season 2', key: 'season-02' },
-  { href: '/seasons/season-03', label: 'Season 3', key: 'season-03' },
-  { href: '/seasons/season-04', label: 'Season 4', key: 'season-04' },
+const seasons = getSeriesSeasons();
+const seasonItems = seasons.map((season) => ({
+  href: `/seasons/${season.slug}`,
+  label: `S${season.order}`,
+  fullLabel: `Season ${season.order}: ${season.title}`,
+  key: season.slug,
+}));
+
+const utilityItems = [
   { href: '/timeline', label: 'Timeline', key: 'timeline' },
   { href: '/guide', label: 'Guide', key: 'guide' },
 ];
+
+const navItems = [...seasonItems, ...utilityItems];
 ---
 
 <header class="site-header">
@@ -29,7 +36,18 @@ const navItems = [
 
     <nav class="desktop-nav" aria-label="Main Navigation">
       <ul class="nav-links">
-        {navItems.map((item) => (
+        {seasonItems.map((item) => (
+          <li>
+            <a
+              href={withBase(item.href)}
+              class:list={['nav-link', 'nav-link-season', { active: activeNav === item.key }]}
+              title={item.fullLabel}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+        {utilityItems.map((item) => (
           <li>
             <a
               href={withBase(item.href)}
@@ -90,7 +108,17 @@ const navItems = [
         Home
       </a>
     </li>
-    {navItems.map((item) => (
+    {seasonItems.map((item) => (
+      <li>
+        <a
+          href={withBase(item.href)}
+          class:list={['mobile-nav-link', { active: activeNav === item.key }]}
+        >
+          {item.fullLabel}
+        </a>
+      </li>
+    ))}
+    {utilityItems.map((item) => (
       <li>
         <a
           href={withBase(item.href)}

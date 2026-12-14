@@ -16,9 +16,8 @@ const path = Astro.url.pathname;
 function detectNav(pathname: string): string {
   if (pathname.includes('/guide')) return 'guide';
   if (pathname.includes('/timeline')) return 'timeline';
-  for (const n of ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14']) {
-    if (pathname.includes(`season-${n}`)) return `season-${n}`;
-  }
+  const match = pathname.match(/season-(\d{2})/);
+  if (match) return `season-${match[1]}`;
   return '';
 }
 
