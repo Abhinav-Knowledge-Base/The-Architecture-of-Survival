@@ -24,7 +24,7 @@ Through taps and drains that, where they are built and kept, disappear into ordi
 
 ## What the evidence supports
 
-Level 1: cities that built and maintained these works cut waterborne disease. Level 2: the gain tracks coverage and upkeep, not the mere existence of a plan.
+Level 1–2: faecal-oral disease fell where supply and sewers were built and kept. The gain tracks coverage and upkeep.
 
 ## Common confusion
 

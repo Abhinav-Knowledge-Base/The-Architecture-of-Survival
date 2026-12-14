@@ -16,7 +16,7 @@ A runaway chain was imaginable. A steady one required a moderator, a fuel arrang
 
 ## The breakthrough
 
-2 December 1942: Fermi’s Chicago Pile-1, the first self-sustaining chain reaction. Control rods and the delayed fraction of neutrons made the reaction something operators could hold. Wartime piles then bred material; power plants came later.
+2 December 1942: Fermi’s Chicago Pile-1, the first self-sustaining chain reaction. Control rods and the delayed fraction of neutrons made the reaction something operators could hold. Wartime production reactors followed; power plants came later.
 
 ## How it reaches people
 

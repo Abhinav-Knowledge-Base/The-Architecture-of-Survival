@@ -20,7 +20,7 @@ Civil registration and William Farr’s mortality tables; the numerical method i
 
 ## How it reaches people
 
-Through registrar’s offices, sanitary reports, and maps that pointed at a supply rather than at a moral.
+Through registration offices, sanitary reports, and maps that pointed at a supply rather than at a moral.
 
 ## What the evidence supports
 
