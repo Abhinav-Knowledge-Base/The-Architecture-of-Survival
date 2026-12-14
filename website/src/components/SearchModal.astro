@@ -1,0 +1,122 @@
+---
+import { getAllSeriesEpisodes } from '../lib/seasons';
+import { withBase } from '../lib/base';
+
+const episodes = getAllSeriesEpisodes().map((e) => ({
+  title: e.title,
+  season: e.seasonTitle,
+  slug: e.slug,
+  logline: e.logline,
+  url: withBase(`/episodes/${e.seasonSlug}/${e.slug}`),
+}));
+---
+
+<div id="search-modal" class="search-modal-backdrop" aria-hidden="true">
+  <div class="search-modal-panel">
+    <div class="search-input-wrapper">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="Search dossiers (germ theory, Haber–Bosch, transistor…)"
+        autocomplete="off"
+      />
+      <kbd class="search-kbd" id="search-close-btn" style="cursor: pointer;">ESC</kbd>
+    </div>
+
+    <div id="search-results" class="search-results-list">
+      <div class="search-empty">Type to search dossiers across The Map and the field seasons.</div>
+    </div>
+  </div>
+</div>
+
+<script define:vars={{ episodes }}>
+  const modal = document.getElementById('search-modal');
+  const input = document.getElementById('search-input');
+  const resultsContainer = document.getElementById('search-results');
+  const closeBtn = document.getElementById('search-close-btn');
+
+  function openSearch() {
+    if (!modal) return;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    setTimeout(() => input?.focus(), 50);
+  }
+
+  function closeSearch() {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (input) input.value = '';
+    renderResults([]);
+  }
+
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (target instanceof Element && target.closest('[data-open-search]')) openSearch();
+  });
+  closeBtn?.addEventListener('click', closeSearch);
+
+  modal?.addEventListener('click', (e) => {
+    if (e.target === modal) closeSearch();
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      modal?.classList.contains('open') ? closeSearch() : openSearch();
+    }
+    if (e.key === 'Escape' && modal?.classList.contains('open')) {
+      closeSearch();
+    }
+  });
+
+  function renderResults(matches) {
+    if (!resultsContainer) return;
+
+    if (!input?.value.trim()) {
+      resultsContainer.innerHTML = `<div class="search-empty">Type to search dossiers across The Map and the field seasons.</div>`;
+      return;
+    }
+
+    if (matches.length === 0) {
+      resultsContainer.innerHTML = `<div class="search-empty">No matches. Try vaccine, steam, DNA, or electricity.</div>`;
+      return;
+    }
+
+    resultsContainer.innerHTML = matches
+      .slice(0, 10)
+      .map(
+        (m) => `
+      <a href="${m.url}" class="search-result-item">
+        <div class="search-result-title">${m.title}</div>
+        <div class="search-result-sub">${m.season} · <span style="font-style: italic;">${m.logline}</span></div>
+      </a>
+    `
+      )
+      .join('');
+  }
+
+  input?.addEventListener('input', (e) => {
+    const q = e.target.value.toLowerCase().trim();
+    if (!q) {
+      renderResults([]);
+      return;
+    }
+
+    const matches = episodes.filter((ep) => {
+      return (
+        ep.title.toLowerCase().includes(q) ||
+        ep.logline.toLowerCase().includes(q) ||
+        ep.slug.toLowerCase().includes(q) ||
+        ep.season.toLowerCase().includes(q)
+      );
+    });
+
+    renderResults(matches);
+  });
+</script>

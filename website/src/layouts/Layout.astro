@@ -1,20 +1,28 @@
 ---
 import '../styles/global.css';
+import Header from '../components/Header.astro';
+import SearchModal from '../components/SearchModal.astro';
 import SiteTabs from '../components/SiteTabs.astro';
-import { withBase } from '../lib/base';
 
 interface Props {
   title: string;
   description?: string;
+  activeNav?: string;
 }
 
-const { title, description = 'Discoveries and inventions across scientific fields — mapped first, then told in depth.' } = Astro.props;
+const { title, description = 'Discoveries and inventions across scientific fields — mapped first, then told in depth.', activeNav: activeNavProp } = Astro.props;
 const path = Astro.url.pathname;
-const home =
-  path.endsWith('/The-Architecture-of-Survival/') ||
-  path.endsWith('/The-Architecture-of-Survival') ||
-  path === '/' ||
-  path.endsWith('/index.html');
+
+function detectNav(pathname: string): string {
+  if (pathname.includes('/guide')) return 'guide';
+  if (pathname.includes('/timeline')) return 'timeline';
+  for (const n of ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14']) {
+    if (pathname.includes(`season-${n}`)) return `season-${n}`;
+  }
+  return '';
+}
+
+const activeNav = activeNavProp ?? detectNav(path);
 ---
 
 <html lang="en">
@@ -31,20 +39,7 @@ const home =
     <title>{title}</title>
   </head>
   <body>
-    <header class="site-header">
-      <div class="wrap header-row">
-        <a class="brand" href={withBase('/')}>
-          <span class="brand-title">The Architecture of Survival</span>
-          <span class="brand-tag">Map by field · deep seasons</span>
-        </a>
-        <nav class="desktop-nav" aria-label="Sections">
-          <a href={withBase('/')} aria-current={home ? 'page' : undefined}>Home</a>
-          <a href={withBase('/seasons/season-01')}>The Map</a>
-          <a href={withBase('/timeline')}>Timeline</a>
-          <a href={withBase('/guide')}>How to read</a>
-        </nav>
-      </div>
-    </header>
+    <Header activeNav={activeNav} />
     <main class="wrap">
       <slot />
     </main>
@@ -57,5 +52,6 @@ const home =
       </div>
     </footer>
     <SiteTabs />
+    <SearchModal />
   </body>
 </html>
